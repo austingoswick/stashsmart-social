@@ -10,6 +10,7 @@ Ideas for Nov 28 to Dec 4, the stretch between Thanksgiving and early December. 
    - Angle: The holidays fill the trash. Household garbage can jump a quarter between Thanksgiving and New Year's. Habit: eat what's in the fridge before the next big shop.
    - Headline: "Household trash can grow 25% between Thanksgiving and New Year's."
    - Source: U.S. EPA, Green Your Holiday Scene (archived, undated): "household garbage ... can increase by 25 percent between Thanksgiving and New Year's Day, from 4 million tons to 5 million tons." https://archive.epa.gov/students/web/html/holiday.html (all household garbage, not just food; also cited by ReFED and NRDC)
+   - Used: 2026-11-29 (AM; cited EPA archived newsroom release, all household trash, not only food)
 
 2. **What StashSmart helps you do** (Pantry expiry alerts, price headline)
    - Angle: Veggies are the thing getting pricier this year. The bagged spinach you forgot about costs more than it used to; the 48-hour heads-up gets it into dinner first. Different stat from the Nov 16 lettuce post.
@@ -47,6 +48,7 @@ Ideas for Nov 28 to Dec 4, the stretch between Thanksgiving and early December. 
    - Angle: The leftovers are gone by Monday and nobody has a plan. Save three recipes to this week's dates now so "What's for dinner?" is already answered.
    - Headline: "The leftovers are gone. Pick this week's three dinners now."
    - Source: none
+   - Used: 2026-11-29 (PM)
 
 9. **Attention-grabbing hook** (myth or fact, Fri Dec 4 or Sat Dec 5 PM)
    - Angle: "Myth or fact: you can freeze eggs in the shell." Myth. Crack them, beat yolks and whites together, then freeze. Handy with eggs cheaper and baking season starting.

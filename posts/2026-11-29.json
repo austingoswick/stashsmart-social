@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "status": "approved",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "food-waste fact",
+      "image": "images/2026-11-29/am.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Holiday season",
+        "headline": "Household trash can grow 25% between Thanksgiving and New Year's.",
+        "body": "Before the next big grocery run, make one dinner from what's already in the fridge.",
+        "tip": "Shop the fridge first.",
+        "source": "U.S. EPA"
+      },
+      "caption": "The fridge is finally getting back to normal after Thursday. Enjoy it, because the next five weeks are a lot.\n\nThe U.S. EPA says household trash can grow about 25% between Thanksgiving and New Year's. That's wrapping paper and boxes too, not only food. But the food part is the bit we can actually do something about.\n\nOne easy habit: before the next big grocery run, make one dinner from what's already in there. The half onion, the last of the rice, that one sweet potato.\n\nWhat's the most random thing in your fridge right now?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "U.S. EPA newsroom (archived): household waste increases by about 25% between Thanksgiving and New Year's Day (about 1 million extra tons a week). Covers all household garbage, not only food. https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/bdc382c3e8162e6d852570d60070fee8.html and EPA Green Your Holiday Scene https://archive.epa.gov/students/web/html/holiday.html; also cited by NPR, Dec 26, 2025 https://www.npr.org/2025/12/26/nx-s1-5649424/holiday-waste-recycling-tips-mistakes. IDEAS.md 2026-11-27 #1.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "what the app helps you do",
+      "image": "images/2026-11-29/pm.jpg",
+      "image_spec": {
+        "style": "cyan",
+        "kicker": "Meals",
+        "headline": "The leftovers are gone. Pick this week's three dinners now.",
+        "body": "Save three recipes to the nights you'll cook them, so “What's for dinner?” already has an answer.",
+        "tip": "Smart shopping made easy."
+      },
+      "caption": "Sunday night after Thanksgiving. The last of the turkey went into someone's sandwich at lunch, and tomorrow is a regular Monday again.\n\nThis is usually when \"What's for dinner?\" turns into a 6pm scramble.\n\nA small thing that helps: pick three dinners for the week tonight, while you're still on holiday time. In StashSmart's Meals, you save a recipe to the day you plan to cook it, and the whole family can see what's coming.\n\nComing soon on iPhone. What's one dinner on your list this week? 🍗\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "none (no stat). IDEAS.md 2026-11-27 #8.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ],
+  "approved_by": "auto-approval granted by Austin 2026-11-24"
+}
