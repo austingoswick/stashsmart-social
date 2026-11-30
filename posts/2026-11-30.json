@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-30",
+  "status": "approved",
+  "approved_by": "auto-approval granted by Austin 2026-11-24",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "attention-grabbing hook",
+      "image": "images/2026-11-30/am.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Cyber Monday",
+        "headline": "74% of shoppers expect to cut costs this holiday season. What's your move?",
+        "body": "Store brand, coupons, waiting for the sale, or just buying less. One word in the comments.",
+        "tip": "Every little bit counts.",
+        "source": "Circana, 2026 U.S. Holiday Purchase Intentions Study"
+      },
+      "caption": "Happy Cyber Monday. Your inbox is probably full of sales you never asked for.\n\nHere's a number that made us feel a little less alone: 74% of shoppers expect to do something to save money this holiday season, according to Circana's 2026 holiday study.\n\nSo what's your move? Store brand, coupons, waiting for the sale, or just buying less. One word is plenty. 💰\n\nWe'll read every answer.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "Circana, 2026 U.S. Holiday Purchase Intentions Study (3,534 U.S. consumers), press release Oct 8, 2026: \"Nearly three-quarters (74%) of consumers expect to adopt money-saving behaviors\". Holiday spending overall, not only groceries. https://www.circana.com/post/circana-s-2026-holiday-study-finds-consumers-spending-selectively-not-stepping-away ; also Supermarket News, Oct 12, 2026 https://www.supermarketnews.com/grocery-trends-data/u-s-holiday-spending-expected-to-dip-as-shoppers-focus-on-value . IDEAS.md 2026-11-27 #6.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "what the app helps you do",
+      "image": "images/2026-11-30/pm.jpg",
+      "image_spec": {
+        "style": "cyan",
+        "kicker": "Family plan",
+        "headline": "You just left the store. Then the text comes in: we're out of coffee.",
+        "body": "Everyone at home adds to one shared List, so it's in the cart the first time.",
+        "tip": "Smart shopping made easy."
+      },
+      "caption": "You're pulling out of the parking lot when your phone buzzes. \"We're out of coffee.\" Never ten minutes earlier. Always right now.\n\nThat's the moment the Family plan is for. Up to 4 people share one List and one Pantry, so whoever's home adds coffee before you leave, and it's in the cart the first time.\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon on iPhone.\n\nTag the person who always texts after you've left. 🙌\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "none (no stat; pricing from PLAYBOOK.md). Family plan shared List, new angle (not from IDEAS.md). IDEAS.md 2026-11-27 #4 beef skipped: USDA ERS page couldn't be opened to confirm the 9.0% today.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ]
+}

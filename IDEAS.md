@@ -38,6 +38,7 @@ Ideas for Nov 28 to Dec 4, the stretch between Thanksgiving and early December. 
    - Angle: Almost everyone has a money-saving move this season. Store brand, coupons, waiting for the sale, or buying less. One-word answer.
    - Headline: "74% of shoppers plan to cut costs this holiday season. What's your move?"
    - Source: Circana, 2026 U.S. Holiday Purchase Intentions Study (3,534 U.S. consumers), via Supermarket News, Oct 12, 2026: 74% expect to adopt money-saving measures. https://www.supermarketnews.com/grocery-trends-data/u-s-holiday-spending-expected-to-dip-as-shoppers-focus-on-value (holiday spending overall, not only groceries)
+   - Used: 2026-11-30 (AM; Circana release Oct 8, 2026 confirmed 74% "expect to adopt money-saving behaviors")
 
 7. **Food-waste fact** (positive, "you're already doing it")
    - Angle: Tighter budgets are making people waste less. Households spending less on groceries were the most likely to say they're wasting less. Habit: shop the fridge first. Different number from the Nov 21 56% post.
