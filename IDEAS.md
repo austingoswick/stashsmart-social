@@ -44,6 +44,7 @@ Ideas for Nov 28 to Dec 4, the stretch between Thanksgiving and early December. 
    - Angle: Tighter budgets are making people waste less. Households spending less on groceries were the most likely to say they're wasting less. Habit: shop the fridge first. Different number from the Nov 21 56% post.
    - Headline: "Households spending less on groceries were 40% more likely to waste less."
    - Source: ReFED and YouGov, American Households in 2026 (1,000 U.S. households, self-reported), via The Packer, Jul 16, 2026. https://www.thepacker.com/news/sustainability/rising-food-prices-drive-americans-waste-less and https://refed.org/uploads/2026-refed-yougov-survey-report-final.pdf (check the wording in the PDF: compared with households whose spending didn't change)
+   - Used: 2026-12-01 (AM; 40% dropped, only 72 households; used the report's "three behavioral changes, at least 24% more likely" finding instead)
 
 8. **What StashSmart helps you do** (Meals, post Sun Nov 29 or Mon Nov 30)
    - Angle: The leftovers are gone by Monday and nobody has a plan. Save three recipes to this week's dates now so "What's for dinner?" is already answered.
@@ -60,6 +61,7 @@ Ideas for Nov 28 to Dec 4, the stretch between Thanksgiving and early December. 
     - Angle: Every family has the person who buys a new bag of flour or bottle of vanilla for every cookie batch. Tag them. Caption can note sugar and sweets are up 6.5% this year and nod to "Do I have this?" without a hard sell.
     - Headline: "Tag the person who buys new vanilla every time they bake."
     - Source (caption stat): USDA ERS, Food Price Outlook (Nov 24, 2026): sugar and sweets forecast +6.5% in 2026. https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
+    - Used: 2026-12-01 (PM; no stat in caption)
 
 ## 2026-11-20
 

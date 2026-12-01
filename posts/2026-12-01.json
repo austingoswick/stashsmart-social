@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-01",
+  "status": "approved",
+  "approved_by": "auto-approval granted by Austin 2026-11-24",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "food-waste fact",
+      "image": "images/2026-12-01/am.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Small habits add up",
+        "headline": "Households that made three small changes were at least 24% more likely to say they waste less.",
+        "body": "Eating leftovers more often, planning meals, buying the smaller package.",
+        "tip": "Pick one to try this week.",
+        "source": "ReFED and YouGov, American Households in 2026"
+      },
+      "caption": "Small habits really do add up, and now there's a number on it.\n\nIn a January survey of U.S. households by ReFED and YouGov, shoppers whose grocery bills changed in the past year and who made three small changes were at least 24% more likely to say they're wasting less food than those who made none.\n\nNothing dramatic either. Eating the leftovers. Planning a few dinners. Grabbing the smaller bag of spinach. 🥫\n\nWhich one are you already doing? Tell us below.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "ReFED and YouGov, American Households in 2026: Grocery Spending, Behavior Change, and Food Waste Reduction (nationally representative survey of 1,000 U.S. households, January 2026, self-reported; behavior questions asked of the 632 households whose grocery spending changed due to prices). Exec summary: \"A household making three behavioral changes was therefore at least 24% more likely to report wasting less than a household not making any.\" Behaviors named in the report include using leftovers more often, meal planning, choosing smaller quantities/packages. https://refed.org/uploads/2026-refed-yougov-survey-report-final.pdf ; https://refed.org/articles/new-report-shows-opportunity-to-engage-consumers-on-food-waste-with-affordability-message/ . IDEAS.md 2026-11-27 #7 adapted: the suggested 40% figure was dropped because it rests on only 72 households the report calls 'indicative'.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "attention-grabbing hook",
+      "image": "images/2026-12-01/pm.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Baking season",
+        "headline": "Tag the person who buys new vanilla every time they bake.",
+        "body": "Somewhere in that cabinet there's a second bottle. Maybe a third.",
+        "tip": "Do I have this? Check before you buy."
+      },
+      "caption": "Every family has one. Cookie night comes around and they walk in with a brand new bottle of vanilla.\n\nMeanwhile there are two half-full ones hiding behind the cinnamon. Same goes for the baking soda, the brown sugar and that third bag of chocolate chips.\n\nBaking season is when it happens most. A quick look in the cabinet before the store saves a few dollars every time.\n\nTag your vanilla person. We won't say who sent you. 🙌\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "none (no stat). IDEAS.md 2026-11-27 #10; sugar and sweets +6.5% caption stat left out (ERS page not confirmed today).",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ]
+}
