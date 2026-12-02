@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "status": "approved",
+  "approved_by": "auto-approval granted by Austin 2026-11-24",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "food-waste fact",
+      "image": "images/2026-12-02/am.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Did you know",
+        "headline": "Of all the food wasted at U.S. stores, restaurants and homes, 40% is wasted at home.",
+        "body": "That's the part we can actually change, starting tonight.",
+        "tip": "Shop your fridge before the next store run.",
+        "source": "U.S. EPA, 2019 Wasted Food Report"
+      },
+      "caption": "40%. That's how much of the food wasted at U.S. stores, restaurants and homes gets tossed at home, according to the EPA's 2019 Wasted Food Report. Restaurants and other food service make up another 40%, stores the rest.\n\nWe actually like that number. It's the slice we control.\n\nOne easy habit for this week: before you write the grocery list, open the fridge and plan one dinner around what's already in there. 🥫\n\nWhat's the thing in your fridge that always gets forgotten?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "U.S. EPA, 2019 Wasted Food Report (corrected Apr 2024), Table 3: residential 26,502,346 tons/year, 40.0% of 66.2 million tons generated in food retail, food service and residential sectors; exec summary: '40% was from households, 40% was from food service providers, and 20% was from food retail.' https://www.epa.gov/system/files/documents/2024-04/2019-wasted-food-report_508_opt_ec_4.23correction.pdf",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "what the app helps you do",
+      "image": "images/2026-12-02/pm.jpg",
+      "image_spec": {
+        "style": "cyan",
+        "kicker": "Latke week",
+        "headline": "Hanukkah starts Friday. Check for oil before you buy another bottle.",
+        "body": "StashSmart checks your Pantry while you're still in the aisle.",
+        "tip": "Do I have this?"
+      },
+      "caption": "Hanukkah starts at sundown Friday, and if latkes are on the menu, so is a lot of oil.\n\nHere's the thing. There's a good chance a half bottle is already in the cabinet, right next to the one from last year. Same with the onions you forgot were in the bin.\n\nThat's the moment we're building StashSmart for. You're in the aisle, you ask \"Do I have this?\" and the app checks your Pantry before you grab another bottle. 🔥\n\nComing soon to iPhone. Meanwhile, settle it for us: applesauce or sour cream?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "Hebcal, Chanukah 2026: begins at sundown on Friday, 4 December 2026, ends at nightfall Saturday, 12 December 2026. https://www.hebcal.com/holidays/chanukah-2026 . IDEAS.md 2026-11-20 #7.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ]
+}

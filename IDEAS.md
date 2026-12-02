@@ -105,6 +105,7 @@ Ideas for Nov 21 to 27, plus a couple that run into early December. Thanksgiving
    - Angle: Latke night needs potatoes, onions and a lot of oil, and there's probably half a bottle of oil already in the cabinet. Check before you buy. Keep it warm and inclusive, no religious claims.
    - Headline: "Hanukkah starts Dec. 4. Check for oil before you buy another bottle."
    - Source: Hebcal, Chanukah 2026 (begins at sundown Fri Dec 4). https://www.hebcal.com/holidays/chanukah-2026
+   - Used: 2026-12-02 (PM; Hebcal confirmed sundown Fri Dec 4)
 
 8. **Food-waste fact**
    - Angle: Wasted food doesn't just cost money; in the landfill it turns into methane fast. Keep it calm and practical: eat the leftovers, freeze what you won't.
