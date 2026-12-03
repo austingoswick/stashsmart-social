@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "status": "approved",
+  "approved_by": "auto-approval granted by Austin 2026-11-24",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "what the app helps you do",
+      "image": "images/2026-12-03/am.jpg",
+      "image_spec": {
+        "style": "cyan",
+        "kicker": "Pantry",
+        "headline": "Beef is on track to cost 9% more this year.",
+        "body": "Raw ground beef keeps 1 to 2 days in the fridge. StashSmart's Pantry keeps track so it gets cooked or frozen in time.",
+        "tip": "Not dinner by tomorrow? Freeze it.",
+        "source": "USDA ERS Food Price Outlook, Nov 2026; FoodSafety.gov"
+      },
+      "caption": "Beef is on track to cost 9% more this year, according to the USDA's latest Food Price Outlook.\n\nAnd raw ground beef only keeps 1 to 2 days in the fridge. Buy it Saturday, forget about it until Tuesday, and that's money in the trash.\n\nEasy fix: if it's not dinner by tomorrow, freeze it. Frozen, it's good for 3 to 4 months. 🧊\n\nThat's what we're building StashSmart's Pantry for, so the pound of beef hiding behind the milk doesn't get forgotten. Coming soon to iPhone.\n\nWhat's your go-to ground beef dinner?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "USDA ERS, Food Price Outlook, Summary Findings (updated 11/24/2026): 'Beef and veal prices are forecast to increase 9.0 percent in 2026, with a forecast interval of 8.2 to 9.8 percent.' https://ers.usda.gov/data-products/food-price-outlook/summary-findings ; FoodSafety.gov Cold Food Storage Chart: hamburger/ground beef refrigerator 1 to 2 days, freezer 3 to 4 months. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . IDEAS.md 2026-11-27 #4.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "attention-grabbing hook",
+      "image": "images/2026-12-03/pm.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Myth or fact",
+        "headline": "You can put a carton of eggs straight in the freezer.",
+        "body": "Myth. Crack them, beat the yolks and whites together, then freeze.",
+        "tip": "In the fridge, raw eggs in the shell keep 3 to 5 weeks.",
+        "source": "FoodSafety.gov, Cold Food Storage Chart"
+      },
+      "caption": "Myth or fact: you can put a carton of eggs straight in the freezer.\n\nMyth. FoodSafety.gov says not to freeze eggs in the shell. Crack them into a bowl, beat the yolks and whites together, then freeze.\n\nHandy right now, with egg prices down this year and cookie season here. Grab the extra dozen, and whatever you won't use in time goes in the freezer the right way. In the fridge, raw eggs in the shell keep 3 to 5 weeks.\n\nDid you know this one? Yes or no in the comments.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "FoodSafety.gov Cold Food Storage Chart, raw eggs in shell: refrigerator 3 to 5 weeks; freezer 'Do not freeze in shell. Beat yolks and whites together, then freeze.' https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . Egg prices down: USDA ERS Food Price Outlook (11/24/2026) eggs -29.5% in 2026 (already posted Nov 28; no number used here). IDEAS.md 2026-11-27 #9.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ]
+}

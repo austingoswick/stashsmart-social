@@ -28,6 +28,7 @@ Ideas for Nov 28 to Dec 4, the stretch between Thanksgiving and early December. 
    - Angle: Beef costs a lot more this year, and raw ground beef only gives you a day or two in the fridge. Get the heads-up, cook it or freeze it.
    - Headline: "Beef is up 9% this year. Ground beef gives you 1 to 2 days."
    - Source: USDA ERS, Food Price Outlook (Nov 24, 2026): beef and veal forecast +9.0% in 2026. https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings and FoodSafety.gov Cold Food Storage Chart (raw ground meats: fridge 1 to 2 days, freezer 3 to 4 months). https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+   - Used: 2026-12-03 (AM; ERS page confirmed +9.0%, updated 11/24; FoodSafety.gov confirmed 1 to 2 days)
 
 5. **Food-waste fact** (post Sat Nov 28 or Sun Nov 29)
    - Angle: Turn the turkey carcass and last bits into soup, then freeze half for a busy December night. Habit attached, "save this" CTA.
@@ -56,6 +57,7 @@ Ideas for Nov 28 to Dec 4, the stretch between Thanksgiving and early December. 
    - Angle: "Myth or fact: you can freeze eggs in the shell." Myth. Crack them, beat yolks and whites together, then freeze. Handy with eggs cheaper and baking season starting.
    - Headline: "Myth or fact: you can toss a carton of eggs in the freezer."
    - Source: FoodSafety.gov, Cold Food Storage Chart (eggs, raw in shell: "Do not freeze in shell. Beat yolks and whites together, then freeze"; fridge 3 to 5 weeks). https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+   - Used: 2026-12-03 (PM; chart wording confirmed)
 
 10. **Attention-grabbing hook** (tag a friend, baking season)
     - Angle: Every family has the person who buys a new bag of flour or bottle of vanilla for every cookie batch. Tag them. Caption can note sugar and sweets are up 6.5% this year and nod to "Do I have this?" without a hard sell.
