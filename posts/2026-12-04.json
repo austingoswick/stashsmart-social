@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-04",
+  "status": "approved",
+  "approved_by": "auto-approval granted by Austin 2026-11-24",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "food-waste fact",
+      "image": "images/2026-12-04/am.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Did you know",
+        "headline": "Wasted food in the U.S. uses as much water each year as 50 million homes.",
+        "body": "That's water spent growing and making food nobody ended up eating.",
+        "tip": "Before the weekend shop, cook what's already in the fridge.",
+        "source": "U.S. EPA, From Farm to Kitchen, 2021"
+      },
+      "caption": "Every year, the food wasted across the U.S. uses about as much water as 50 million American homes. That's from the EPA.\n\nBig number. The fix starts small, though. Before the weekend grocery run, take two minutes with the fridge door open and see what needs eating first. Build one dinner around it. 🥛\n\nWhat's the thing in your fridge that always gets forgotten?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "U.S. EPA, From Farm to Kitchen: The Environmental Impacts of U.S. Food Waste (Nov 2021), Executive Summary: U.S. food loss and waste each year embodies '22 trillion L (5.9 trillion gallons) blue water - equal to annual water use of 50 million American homes.' https://www.epa.gov/system/files/documents/2021-11/from-farm-to-kitchen-the-environmental-impacts-of-u.s.-food-waste_508-tagged.pdf ; also https://19january2025snapshot.epa.gov/land-research/farm-kitchen-environmental-impacts-us-food-waste . New stat, not used before.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "attention-grabbing hook",
+      "image": "images/2026-12-04/pm.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "One-word answer",
+        "headline": "Latkes tonight. Applesauce or sour cream?",
+        "body": "Hanukkah starts at sundown. Tell us how your family tops them.",
+        "tip": "\"Both\" counts as one word, we decided."
+      },
+      "caption": "Happy Hanukkah to everyone lighting the first candle tonight.\n\nIf latkes are on the table, there's one question that splits every family. Applesauce or sour cream?\n\nOne word in the comments. If your answer is \"both,\" we get it. And if your house tops them with something else entirely, we really want to know what.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "No stat. Hebcal, Chanukah 2026: begins at sundown Fri Dec 4, 2026 (confirmed for the Dec 2 post). https://www.hebcal.com/holidays/chanukah-2026",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ]
+}
