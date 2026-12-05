@@ -10,6 +10,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Angle: A lot of holiday waste happens before anyone cooks, when the fridge gets cleared to make room. Habit: start an "eat the fridge" week now, two weeks out, so nothing has to be tossed later.
    - Headline: "42% of hosts toss food just clearing the fridge before a holiday."
    - Source: ReFED, Make A Plan! Thanksgiving Food Waste Starts Way Sooner Than You Think (Oct 30, 2026; NIQ BASES survey, Sept 2026, n=2,017). The finding is that 42% of Thanksgiving hosts discard food while "clearing out the fridge or pantry ahead of the holiday," and 36% clear out the freezer. https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/ (These are Thanksgiving hosts, so the caption should say so and apply it to Christmas as advice.)
+   - Used: 2026-12-05 (AM; ReFED page confirmed 42% of Thanksgiving hosts)
 
 2. **Food-waste fact** (positive habit)
    - Angle: Most people never use the easiest leftover saver they own. 31% end up tossing fresh holiday leftovers, but only 23% freeze them. Habit: freeze a portion on day two.
@@ -25,6 +26,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Angle: Make the dough this weekend and bake it fresh the week of Christmas. Freeze it double-wrapped, labeled and dated. Thaw it in the fridge, not on the counter. Don't freeze frosted cookies; frost them after they thaw.
    - Headline: "Raw cookie dough: 2 to 3 days in the fridge, 3 months frozen."
    - Source: Michigan State University Extension, Plan ahead cookies you can use, safely (raw dough is 2 to 3 days covered in the fridge and up to 3 months frozen; baked cookies about 2 months frozen). https://www.canr.msu.edu/news/plan_ahead_cookies_you_can_use_-_safely (This page is from 2012 but the guidance is standard. Caption: don't eat the raw dough, per FoodSafety.gov.)
+   - Used: 2026-12-05 (PM; MSU confirmed 3 months frozen, thaw in fridge, frost after thawing; fridge days not stated, left out)
 
 5. **Attention-grabbing hook** (number-answer poll)
    - Angle: Everyone has a cookie number. Ask how many batches people are baking this year. Use the Instacart peak as the hook and keep it light.

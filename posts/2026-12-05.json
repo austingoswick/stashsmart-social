@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-05",
+  "status": "approved",
+  "approved_by": "auto-approval granted by Austin 2026-11-24",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "food-waste fact",
+      "image": "images/2026-12-05/am.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Did you know",
+        "headline": "42% of Thanksgiving hosts say they toss food just clearing out the fridge beforehand.",
+        "body": "Christmas is about three weeks away. That's enough time to eat through it on purpose.",
+        "tip": "Make one dinner a week from what's already in there.",
+        "source": "ReFED and NIQ holiday survey, Sept 2026"
+      },
+      "caption": "42% of Thanksgiving hosts this year said they throw food out just clearing the fridge or pantry to make room. That's before anyone has cooked a thing. The number comes from a ReFED and NIQ survey.\n\nChristmas is about three weeks away, which is actually good news. That's enough time to eat through it on purpose. Pick one dinner a week and build it from what's already in there: the half bag of rice, the frozen peas, the jar with two pickles left. 🧊\n\nWhat's the oldest thing in your freezer right now?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "ReFED, Make A Plan! Thanksgiving Food Waste Starts Way Sooner Than You Think (Oct 30, 2026), citing NIQ BASES Economic & Thanksgiving Survey, Sept 2026, n=2,017: '42% of Thanksgiving hosts this year say they discard food while clearing out the fridge or pantry ahead of the holiday.' Confirmed on the live page Dec 5. https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/ . New stat, not used before.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "attention-grabbing hook",
+      "image": "images/2026-12-05/pm.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Save this",
+        "headline": "Cookie dough keeps up to 3 months in the freezer.",
+        "body": "Mix it this weekend, bake it fresh the week of Christmas. Thaw it in the fridge, not on the counter.",
+        "tip": "Freezing baked cookies? Frost them after they thaw.",
+        "source": "Michigan State University Extension"
+      },
+      "caption": "Raw cookie dough keeps up to 3 months in the freezer, according to Michigan State University Extension. So you can do the mixing this weekend and save the oven part for later.\n\nWrap the dough well, write the date on it, and when you're ready, thaw it in the fridge instead of on the counter. Baked cookies freeze too, for about 2 months. Just hold off on the frosting until after they thaw.\n\nAnd yes, we know. Don't eat the raw dough. 🙌\n\nSave this one for later. What's the first batch on your list this year?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "Michigan State University Extension, Plan ahead cookies you can use, safely: raw dough can be kept frozen up to three months, thaw in the refrigerator not on the counter; baked cookies can usually be frozen up to two months; frosted cookies: do not freeze, frost or glaze once thawed. Confirmed on the live page Dec 5. https://www.canr.msu.edu/news/plan_ahead_cookies_you_can_use_-_safely . (Fridge '2 to 3 days' from IDEAS.md not stated on the page, so left out.)",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ]
+}
