@@ -47,11 +47,13 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Angle: Guests are coming, everyone's helping and three people grab potatoes. With one shared List for up to 4 people, the second person sees it's covered. The caption can include the plan price line.
    - Headline: "One shared list, so nobody buys a third bag of potatoes."
    - Source: none (pricing from PLAYBOOK.md: Family $3.99/month for up to 4 people). This is a different moment from the Nov 22 milk post and the Nov 30 coffee-text post.
+   - Used: 2026-12-06 (PM)
 
 9. **Attention-grabbing hook** ("be honest", number answer, Fri/Sat)
    - Angle: Everyone has a door full of half-used condiments. Ask for the count, and add a light nod to the Pantry knowing what's open. No stat.
    - Headline: "Be honest: how many open jars of mustard are in your fridge?"
    - Source: none
+   - Used: 2026-12-06 (AM)
 
 10. **Food-waste fact** (fact + habit, folds Meals into a tip)
     - Angle: Nearly everyone hosting cooks extra on purpose, which is fine if the leftovers have a plan. Habit: before the holiday, pick the two meals the leftovers turn into. Keep the caption short and lead with the number.

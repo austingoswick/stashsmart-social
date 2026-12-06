@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "status": "approved",
+  "approved_by": "auto-approval granted by Austin 2026-11-24",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "attention-grabbing hook",
+      "image": "images/2026-12-06/am.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Be honest",
+        "headline": "How many open jars of mustard are in your fridge right now?",
+        "body": "Count the door. Yellow, dijon, the grainy one somebody bought for one recipe.",
+        "tip": "Answer with a number. No peeking at your neighbor's."
+      },
+      "caption": "Quick one for a Sunday. Go open the fridge and count the mustard.\n\nYellow, dijon, the honey one, the grainy jar somebody bought for one recipe. It adds up fast, usually because nobody remembers there's already one open behind the pickles.\n\nThat's a big part of why we're building StashSmart's Pantry. It keeps track of what you already have, so the next jar is one you actually need. 🥫\n\nDrop your number in the comments. Bonus points if you beat four.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "No stat. IDEAS.md 2026-12-04 #9.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "what the app helps you do",
+      "image": "images/2026-12-06/pm.jpg",
+      "image_spec": {
+        "style": "cyan",
+        "kicker": "Family plan",
+        "headline": "One shared list, so nobody buys a third bag of potatoes.",
+        "body": "Up to 4 people in your house share one List. When someone grabs the potatoes, everyone can see it.",
+        "tip": "Hosting this month? Start the list now."
+      },
+      "caption": "Three people offered to help with the holiday shopping. All three came back with potatoes.\n\nIt's a nice problem to have, right up until you're peeling all of them.\n\nWith the StashSmart Family plan, up to 4 people in your house share one List. When one person picks up the potatoes, everyone else can see it before they get to the produce aisle.\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon to iPhone. 🙌\n\nWho in your family always comes home with extra?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "No stat. Pricing from PLAYBOOK.md. IDEAS.md 2026-12-04 #8.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ]
+}
