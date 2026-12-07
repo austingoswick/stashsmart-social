@@ -26,3 +26,4 @@
 - 2026-12-04: plantbasedonabudget, victoriasmealprep, singlemombudgeting, alicetayloreats, couponangel29, budgetbytes
 - 2026-12-05: 5dollardinners, morgantaylerathome, kidseatincolor, weelicious, damndelicious, lalalunchbox
 - 2026-12-06: lunchboxdad, plantbasedonabudget, victoriasmealprep, singlemombudgeting, alicetayloreats, couponangel29
+- 2026-12-07: budgetbytes, 5dollardinners, morgantaylerathome, kidseatincolor, weelicious, damndelicious

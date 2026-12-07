@@ -16,6 +16,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Angle: Most people never use the easiest leftover saver they own. 31% end up tossing fresh holiday leftovers, but only 23% freeze them. Habit: freeze a portion on day two.
    - Headline: "Only 23% of people freeze their holiday leftovers. The freezer is right there."
    - Source: ReFED, Make A Plan! (Oct 30, 2026), same survey. 23% "turn to the freezer to extend the life of leftovers," and 31% of those hosting or attending discard fresh Thanksgiving leftovers. https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/
+   - Used: 2026-12-07 (AM; 23% and 31% wording confirmed via GCN coverage of the ReFED release)
 
 3. **Attention-grabbing hook** (myth or fact, Fri Dec 11 or Sat Dec 12 PM)
    - Angle: Myth. Homemade eggnog keeps 2 to 4 days in the fridge and shouldn't be frozen. Store-bought keeps 3 to 5 days in the fridge and 6 months frozen. Add a "save this" CTA.
@@ -32,6 +33,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Angle: Everyone has a cookie number. Ask how many batches people are baking this year. Use the Instacart peak as the hook and keep it light.
    - Headline: "Cookie baking peaks Dec. 20. How many batches are you making this year?"
    - Source: Instacart, National Cookie Day Report (updated Dec 1, 2026; data Oct 2025 to Sept 2026). On Dec 20, from-scratch chocolate chip orders hit 8 times their usual share (+722%). https://company.instacart.com/data-trends/national-cookie-day-report (These are Instacart orders, so say "on Instacart" in the caption.)
+   - Used: 2026-12-07 (PM; poll only, Instacart stat dropped)
 
 6. **What StashSmart helps you do** (List + "Do I have this?")
    - Angle: There are already three half-used jars of sprinkles in the cabinet. Check before you add a fourth to the cart. It's the same with food coloring and vanilla (a different moment from the Dec 1 vanilla tag post).

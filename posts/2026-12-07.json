@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "status": "approved",
+  "approved_by": "auto-approval granted by Austin 2026-11-24",
+  "posts": [
+    {
+      "slot": "am",
+      "time": "08:00",
+      "pillar": "food-waste fact",
+      "image": "images/2026-12-07/am.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Did you know",
+        "headline": "Only 23% of people say they use the freezer to make leftovers last.",
+        "body": "Meanwhile, 31% of Thanksgiving hosts and guests said they ended up tossing fresh leftovers.",
+        "tip": "Freeze a portion on day two. Label it, date it, done.",
+        "source": "ReFED and NIQ holiday survey, Sept 2026"
+      },
+      "caption": "Only 23% of people in ReFED's holiday survey said they use the freezer to make leftovers last. And 31% of Thanksgiving hosts and guests said they ended up tossing fresh leftovers.\n\nThe freezer is right there, usually holding ice and one sad bag of peas.\n\nSo here's the easy habit for the next round of holiday food. On day two, put a portion in a container, write the date on it and freeze it. Future you gets a dinner in January that's already made. 🧊\n\nDo you freeze leftovers, or do they live in the fridge until they don't?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "ReFED, Make A Plan! Thanksgiving Food Waste Starts Way Sooner Than You Think (Oct 30, 2026; NIQ survey, Sept 2026): 'Only 23% say they turn to the freezer as a way of extending the life of leftovers'; 31% of those hosting or attending discard fresh Thanksgiving leftovers. https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/ (wording confirmed via GCN coverage Nov 25, 2026, https://gcn.com/?p=23522). IDEAS.md 2026-12-04 #2.",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    },
+    {
+      "slot": "pm",
+      "time": "15:00",
+      "pillar": "attention-grabbing hook",
+      "image": "images/2026-12-07/pm.jpg",
+      "image_spec": {
+        "style": "paper",
+        "kicker": "Quick poll",
+        "headline": "How many batches of cookies are you baking this year?",
+        "body": "One for the neighbors, one for the cookie swap, one that never makes it out of the kitchen.",
+        "tip": "Answer with a number in the comments."
+      },
+      "caption": "Cookie season is here, so settle something for us.\n\nHow many batches are you baking this year? Count the neighbors, the teachers, the cookie swap you said yes to back in October. The batch that gets eaten warm off the tray doesn't count.\n\nQuick one before the first batch: look in the cabinet before you shop. There's a decent chance the baking soda is already open in there. 🙌\n\nGive us a number below. We'll go first: four, plus the one that doesn't count.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+      "source_note": "No stat. IDEAS.md 2026-12-04 #5 angle, Instacart stat dropped (not re-confirmed).",
+      "status": "approved",
+      "approved_by": "auto-approval granted by Austin 2026-11-24"
+    }
+  ]
+}
