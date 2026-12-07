@@ -2,22 +2,28 @@
 
 Written every Monday by the weekly performance report. The daily posting run reads this file and leans into what's working. Takeaways only, no raw numbers (this repo is public).
 
-## Week of Nov 23–29, 2026
+## Week of Nov 30–Dec 6, 2026
 
-Posting was on time every day from Tuesday, but reach fell sharply and nothing got a like, comment or save. Most posts reached almost no one, so the problem is distribution, not wording. Holiday week likely hurt too.
+Views rose a little but engagement is still zero and reach is a handful of accounts a day on both platforms. Distribution is still the bottleneck, so treat per-post differences as weak signals.
 
 **Do more of**
-- Myth-vs-fact and "here's what to do right now" how-to hooks (refreeze myth, cold-water turkey thaw). Only posts that drew views and profile visits.
-- Food-waste fact + one easy habit, paper style. Again outperformed app posts.
-- A short Reel or carousel version of the best fact/myth post each week; static single images aren't getting shown.
-- Rotate hashtags: niche and timely tags per post instead of the identical block (still unchanged).
+- Relatable "moment" scenes with a tag-someone or name-someone CTA: the text that arrives as you leave the store, the family member who always buys another vanilla. These led both platforms and drew the only profile visit.
+- Family plan posts built on a real household moment (shared List/Pantry). Best app angle this week, ahead of single-feature posts.
+- Holiday baking and cooking tips with a clear keep-or-freeze rule (cookie dough did well on Facebook).
+- Short, specific questions people can answer in one word or a number.
 
 **Do less of**
-- Meals feature posts: last again, two weeks running. Pause them or fold Meals into a practical tip.
-- Back-to-back app posts in the PM slot (cyan). Keep app posts to about one in three.
-- Long captions that set a scene before the point. Lead with the fact or the myth.
+- Big abstract stats with no everyday hook (water footprint of food waste): last on both platforms.
+- Myth-vs-fact as a default format: it slipped this week. Keep it for strong, timely myths only.
+- Long setups before the point. First line should be the scene or the question.
 
-**Best slot:** AM this week. **Best pillar:** hook (myth/how-to), then food-waste fact. Paper beat cyan.
+**Best slot:** PM (3pm). **Best pillar:** app posts framed as a family moment, then scene-based hooks. Cyan beat paper this week, reversing earlier weeks, so keep the mix.
+
+## Week of Nov 23–29, 2026
+
+**Do more of:** myth-vs-fact and "do this right now" how-to hooks; food-waste fact + one easy habit (paper).
+**Do less of:** Meals feature posts; back-to-back app posts in PM; long scene-setting captions.
+**Best slot:** AM. **Best pillar:** hook, then food-waste fact. Paper beat cyan.
 
 ## Week of Nov 16–22, 2026
 
