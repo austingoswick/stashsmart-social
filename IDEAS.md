@@ -39,6 +39,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Angle: There are already three half-used jars of sprinkles in the cabinet. Check before you add a fourth to the cart. It's the same with food coloring and vanilla (a different moment from the Dec 1 vanilla tag post).
    - Headline: "Sprinkle orders jump 420% in the days before Christmas. Check the cabinet first."
    - Source: Instacart, National Cookie Day Report (Dec 1, 2026). From Dec 14 to 24, sprinkles were +420%, icing +658% and food coloring +359%. https://company.instacart.com/data-trends/national-cookie-day-report
+   - Used: 2026-12-08 (PM; Stacker copy of the report confirmed sprinkles +420% share vs usual, Dec 14 to 24, 2025; stat in caption only)
 
 7. **What StashSmart helps you do** (Pantry expiry alerts, price headline, best on Facebook)
    - Angle: Groceries keep creeping up, so the cheapest food is what's already in your fridge. Use the 48-hour heads-up to cook it first.

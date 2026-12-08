@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-08",
+ "status": "approved",
+ "approved_by": "auto-approval granted by Austin 2026-11-24",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-08/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Tag someone",
+    "headline": "Tag the person with a drawer full of containers and no matching lids.",
+    "body": "Holiday leftovers are on the way, and somewhere in there is the one lid that fits.",
+    "tip": "Match them up this week. Let the loners go."
+   },
+   "caption": "Every house has the drawer. A tall stack of containers, a handful of lids, and somehow none of them go together.\n\nYou always find out at the worst moment. Dinner's over, everyone's full, and you're trying a fourth lid on the same tub of mashed potatoes.\n\nSo before the holiday cooking really starts, give it five minutes. Match up the pairs and let the loners go. Your leftovers will thank you. 🍗\n\nTag the person whose drawer this is. Or just admit it's yours.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Scene hook with tag CTA per INSIGHTS.md (week of Nov 30).",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "what the app helps you do",
+   "image": "images/2026-12-08/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Do I have this?",
+    "headline": "Before you buy more sprinkles, check what's already in the cabinet.",
+    "body": "Ask “Do I have this?” from the baking aisle and see what's at home.",
+    "tip": "Cookie night, minus the fourth jar."
+   },
+   "caption": "Cookie decorating night is coming, and there's a good chance you already own three half-used jars of sprinkles. You'll probably buy a fourth anyway, because who remembers.\n\nYou'd have company. On Instacart last year, sprinkles ran 420% above their usual share of orders from Dec. 14 to 24.\n\nStashSmart has a \"Do I have this?\" check for exactly this moment. Standing in the baking aisle, you look it up and see what's already at home. Coming soon to iPhone. 🙌\n\nWhat's the baking thing you always end up with two of?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "Instacart, National Cookie Day Report (Dec 1, 2026; orders Oct 2025 to Sept 2026, U.S. and Canada): Dec 14 to 24, 2025, sprinkles +420% share of items vs. usual. Confirmed via Stacker syndication https://stacker.com/stories/food-drink/national-cookie-day-report-chocolate-chip-rules-and-speculoos-surges-according ; original https://company.instacart.com/data-trends/national-cookie-day-report . IDEAS.md 2026-12-04 #6.",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  }
+ ]
+}
