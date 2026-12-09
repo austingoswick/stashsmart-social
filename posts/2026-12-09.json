@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-09",
+ "status": "approved",
+ "approved_by": "auto-approval granted by Austin 2026-11-24",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "what the app helps you do",
+   "image": "images/2026-12-09/am.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Pantry",
+    "highlight": "48 hours",
+    "headline": "Half a carton of cream from the pie. You'll hear about it before it turns.",
+    "body": "Pantry tracks what's open and gives you a heads-up while there's still time to use it.",
+    "tip": "Hot cocoa tonight. Problem solved."
+   },
+   "caption": "Someone bought heavy cream for the pie. The pie happened. Half the carton is still sitting in the fridge door, and nobody's thinking about it.\n\nThat's the stuff that gets us. Not the big things, just the leftover bits from one recipe.\n\nStashSmart's Pantry keeps track of what's open and sends a heads-up 48 hours before it goes bad, so the cream ends up in hot cocoa instead of down the sink. Coming soon to iPhone. 🥛\n\nWhat's the half-used thing in your fridge right now?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Pantry 48-hour expiry alert (PLAYBOOK.md), household moment per INSIGHTS.md. Adapted from IDEAS.md 2026-11-20 #5. IDEAS 2026-12-04 #7 (ERS 2.4%) skipped: ERS page couldn't be opened and search results gave conflicting 2026 forecasts.",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-09/pm.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Did you know",
+    "headline": "89% of Thanksgiving hosts cook extra on purpose. Give the leftovers a plan.",
+    "body": "About a third say it's so there's enough for everyone. Another third want the leftovers.",
+    "tip": "Before the next big meal, pick two dinners the extras turn into.",
+    "source": "ReFED and NIQ holiday survey, Sept 2026"
+   },
+   "caption": "89% of Thanksgiving hosts say they make more food than they need, on purpose. That's from a ReFED survey this fall.\n\nHonestly, fair. Nobody wants to be the house that ran out of rolls.\n\nThe trick is deciding what the extras become before the meal, not after. Ham turns into fried rice on Monday. Roasted veggies go in a frittata. Pick two, write them down, and the leftovers have a job. 🍗\n\nCooking for a crowd this month? Tell us your go-to leftover dinner.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "ReFED, Make A Plan! Thanksgiving Food Waste Starts Way Sooner Than You Think (Oct 30, 2026; ReFED with NielsenIQ): \"89% of those hosting a Thanksgiving meal report intentionally preparing more food than needed\", 34% to make sure there's enough, 36% to have leftovers. Confirmed via GCN coverage https://gcn.com/?p=23522 ; original https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/ . IDEAS.md 2026-12-04 #10.",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  }
+ ]
+}

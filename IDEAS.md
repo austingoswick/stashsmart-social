@@ -45,6 +45,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Angle: Groceries keep creeping up, so the cheapest food is what's already in your fridge. Use the 48-hour heads-up to cook it first.
    - Headline: "Groceries are on track to cost 2.4% more this year. Shop the fridge."
    - Source: USDA ERS, Food Price Outlook, Summary Findings (Nov 24, 2026): food-at-home prices are forecast to rise 2.4% in 2026. https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings (Couldn't re-open the ERS page on Dec 4, so confirm before posting. If the Dec 10 CPI release has a fresher year-over-year number, use that instead: https://www.bls.gov/news.release/cpi.nr0.htm)
+   - 2026-12-09: still couldn't open the ERS page and search results conflicted, so not used. Try the Dec 10 CPI instead.
 
 8. **What StashSmart helps you do** (Family plan shared List, holiday guests)
    - Angle: Guests are coming, everyone's helping and three people grab potatoes. With one shared List for up to 4 people, the second person sees it's covered. The caption can include the plan price line.
@@ -62,6 +63,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
     - Angle: Nearly everyone hosting cooks extra on purpose, which is fine if the leftovers have a plan. Habit: before the holiday, pick the two meals the leftovers turn into. Keep the caption short and lead with the number.
     - Headline: "89% of hosts cook extra on purpose. Plan the leftovers too."
     - Source: ReFED, Make A Plan! (Oct 30, 2026). 89% of Thanksgiving hosts report "intentionally preparing more food than needed" (34% to make sure there's enough, 36% to have leftovers). https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/ (Don't post this in the same week as #1 and #2 without spacing them out, since all three come from one source.)
+    - Used: 2026-12-09 (PM; 89%/34%/36% confirmed via GCN coverage of the ReFED release)
 
 ## 2026-11-27
 
