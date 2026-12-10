@@ -22,6 +22,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Angle: Myth. Homemade eggnog keeps 2 to 4 days in the fridge and shouldn't be frozen. Store-bought keeps 3 to 5 days in the fridge and 6 months frozen. Add a "save this" CTA.
    - Headline: "Myth or fact: homemade eggnog keeps in the freezer."
    - Source: FoodSafety.gov, Cold Food Storage Chart (eggnog: commercial is 3 to 5 days refrigerated and 6 months frozen; homemade is 2 to 4 days refrigerated, do not freeze). https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (Confirmed Dec 4. Caption can add: make homemade nog with pasteurized eggs, per https://www.foodsafety.gov/blog/food-safety-tips-holidays)
+   - Used: 2026-12-10 (AM; as a keep-or-freeze "save this" rule, not myth-vs-fact; chart re-confirmed)
 
 4. **Attention-grabbing hook** (how-to, "save this", baking weekend)
    - Angle: Make the dough this weekend and bake it fresh the week of Christmas. Freeze it double-wrapped, labeled and dated. Thaw it in the fridge, not on the counter. Don't freeze frosted cookies; frost them after they thaw.
@@ -46,6 +47,7 @@ Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall 
    - Headline: "Groceries are on track to cost 2.4% more this year. Shop the fridge."
    - Source: USDA ERS, Food Price Outlook, Summary Findings (Nov 24, 2026): food-at-home prices are forecast to rise 2.4% in 2026. https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings (Couldn't re-open the ERS page on Dec 4, so confirm before posting. If the Dec 10 CPI release has a fresher year-over-year number, use that instead: https://www.bls.gov/news.release/cpi.nr0.htm)
    - 2026-12-09: still couldn't open the ERS page and search results conflicted, so not used. Try the Dec 10 CPI instead.
+   - Used: 2026-12-10 (PM; BLS Nov CPI food at home +3.1% over 12 months, as a Family plan butter moment instead of Pantry alerts)
 
 8. **What StashSmart helps you do** (Family plan shared List, holiday guests)
    - Angle: Guests are coming, everyone's helping and three people grab potatoes. With one shared List for up to 4 people, the second person sees it's covered. The caption can include the plan price line.
