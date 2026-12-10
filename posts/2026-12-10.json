@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "status": "drafted",
+ "status": "approved",
  "posts": [
   {
    "slot": "am",
@@ -17,7 +17,8 @@
    },
    "caption": "Eggnog season. Quick rule worth saving.\n\nHomemade eggnog keeps 2 to 4 days in the fridge, and FoodSafety.gov says don't freeze it. Store-bought is more forgiving: 3 to 5 days in the fridge, or up to 6 months in the freezer.\n\nSo if you're making a batch for a party, make it a day or two before, not the weekend before. And that extra carton of the store kind can go straight in the freezer. 🥛\n\nHomemade or store-bought at your house?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "FoodSafety.gov, Cold Food Storage Chart (eggnog, commercial: 3 to 5 days refrigerator, 6 months freezer; homemade: 2 to 4 days refrigerator, do not freeze). Confirmed on the live page 2026-12-10. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . IDEAS.md 2026-12-04 #3, reframed from myth-vs-fact to a keep-or-freeze rule per INSIGHTS.md.",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   },
   {
    "slot": "pm",
@@ -35,7 +36,9 @@
    },
    "caption": "Baking weekend, and two people in your house come home with butter. Nobody's mad. It's just a lot of butter.\n\nFood at home costs 3.1% more than a year ago, according to today's consumer price report from the BLS. Little doubles like that add up.\n\nStashSmart's Family plan puts up to 4 people on one Pantry and one List, so the second person can see the butter's already in the fridge before grabbing another box. 💰\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon to iPhone.\n\nWho's the double-buyer at your house?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "BLS, Consumer Price Index, November 2026 (released Dec 10, 2026): \"The food at home index rose 3.1 percent over the 12 months ending in November.\" https://www.bls.gov/news.release/cpi.htm . Family plan up to 4 people and pricing from PLAYBOOK.md. IDEAS.md 2026-12-04 #7 (CPI instead of ERS), told as a Family plan household moment per INSIGHTS.md.",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   }
- ]
+ ],
+ "approved_by": "auto-approval granted by Austin 2026-11-24"
 }
