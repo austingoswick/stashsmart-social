@@ -2,6 +2,60 @@
 
 Written every Friday by the weekly content-ideas run. The daily posting run reads this file and uses these ideas first (marking each one used with the date). Newest week at the top.
 
+## 2026-12-11
+
+Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukkah ends at nightfall Sat Dec 12, cookie baking peaks Dec 14 to 24, and the winter solstice is Mon Dec 21. Kwanzaa runs Sat Dec 26 to Fri Jan 1. Auto-approval ends Dec 23, so drafts after that need Austin's reply again. Per INSIGHTS.md (week of Nov 30), this week leans on scene hooks with a tag or name-someone CTA, a Family plan moment, holiday keep-or-freeze rules and one-word or number answers. Every fact has an everyday hook and one habit, and there are no myth-vs-fact posts. Off-limits (already posted): everything in posts/ through Dec 11. That includes the ReFED 42%, 23%, 89%, 56%, 24% and 950,000 tons, EPA 40% at home, 25% holiday trash, methane and water, FMI 72% loyalty and 74% Circana, ERS eggs -29.5%, beef +9%, veg +6.5%, BLS food at home +3.1%, eggnog, cookie dough, cheese mold, and the sprinkles, vanilla, potatoes, milk, coffee-text and butter moments. News this week: Nov CPI (BLS, Dec 10) has food at home +3.1% over 12 months, fruits and vegetables +6.7% and eggs -11.8%. A new Ohio State study (Li and Roe, *Waste*, Oct 16, 2026) found Thanksgiving hosts threw out 78% more food than non-participants, produce was the biggest share, and 37% of hosts send guests home with leftovers. It covers Thanksgiving, so captions should say so and apply it to Christmas as advice.
+
+1. **Food-waste fact** (Christmas hosting, post Dec 12 to 15)
+   - Angle: Hosting means more waste, mostly because nobody knows how much guests will eat. Habit: have containers ready and send guests home with a plate. 37% of hosts already do it.
+   - Headline: "Thanksgiving hosts tossed 78% more food. Send guests home with a container."
+   - Source: Li and Roe (Ohio State), "Talking Turkey: Residential Food Waste and Thanksgiving," *Waste* 4(4):36, Oct 16, 2026. Hosts wasted 78% more than households that neither hosted nor attended, and 37% of hosts send guests home with leftovers. https://www.mdpi.com/2813-0391/4/4/36 (Couldn't open MDPI on Dec 11. Figures confirmed via https://www.consumeraffairs.com/news/thanksgiving-food-waste-adds-up-a-little-planning-could-make-a-big-difference-112326.html and https://studyfinds.com/nearly-1-in-5-cooks-toss-food-before-thanksgiving-dinner-even-starts/. Skip the "1 in 5 clear the fridge" stat, which is too close to the Dec 5 ReFED 42% post.)
+
+2. **Food-waste fact** (produce, price hook)
+   - Angle: Produce is what gets wasted most at holiday meals, and it's the grocery category rising fastest. Habit: buy salad greens and herbs last, two days out, not a week ahead.
+   - Headline: "Produce is what we waste most at the holidays. It's up 6.7%."
+   - Source: BLS, CPI November 2026 (Dec 10, 2026). Fruits and vegetables were +6.7% over 12 months (unadjusted). https://www.bls.gov/news.release/cpi.nr0.htm The "most wasted" half is from the Ohio State study above, where produce accounted for the largest share of Thanksgiving food waste (via ConsumerAffairs, link in #1). Say "at Thanksgiving" in the caption.
+
+3. **Food-waste fact** (money, marigold on the figure)
+   - Angle: The yearly cost of wasted food, per person, is about a Christmas dinner several times over. Habit: one "use it up" dinner a week, starting this week.
+   - Headline: "We each spend over $762.00 a year on food that ends up wasted."
+   - Source: ReFED, 2026 U.S. Food Waste Report. Consumers spend more than $762 per person per year, in and out of the home, on food that goes to waste. https://refed.org/uploads/2026-food-waste-report-design-final-1.pdf (Not posted yet. The 950,000-ton figure from the same report ran Nov 20.)
+
+4. **Attention-grabbing hook** (keep-or-freeze, "save this", post Dec 16 to 18)
+   - Angle: Ham is the centerpiece for a lot of Christmas tables, and leftovers come in big. Store-wrapped slices, half or spiral cut keep 3 to 5 days in the fridge. Freeze the rest the day after, and save the bone for soup.
+   - Headline: "Spiral ham: 3 to 5 days in the fridge, up to 2 months frozen."
+   - Source: FoodSafety.gov, Cold Food Storage Chart. Ham, cooked, store-wrapped, slices, half or spiral cut: refrigerator 3 to 5 days, freezer 1 to 2 months. A whole ham keeps 1 week in the fridge. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (Confirmed Dec 11.)
+
+5. **What StashSmart helps you do** (Family plan shared List, Christmas run)
+   - Angle: One of you is already in the store on Dec 23, and the other just remembered the rolls. Put them on the shared List and they show up on the phone in the cart. This is a different moment from the potatoes, milk and coffee-text posts. Caption can include the plan price line.
+   - Headline: "You remembered the rolls. Good thing they're already in the cart."
+   - Source: none (pricing from PLAYBOOK.md: Family $3.99/month for up to 4 people)
+
+6. **What StashSmart helps you do** ("Do I have this?", baking week)
+   - Angle: Eggs are cheaper than a year ago, but baking day still stalls when you're two short. Check the carton count before the store, not halfway through the recipe.
+   - Headline: "Eggs cost 11.8% less than last year. Still, count the carton first."
+   - Source: BLS, CPI November 2026 (Dec 10, 2026). Eggs were -11.8% over 12 months (Table 2, unadjusted). https://www.bls.gov/news.release/cpi.nr0.htm (Different stat from the Nov 28 ERS -29.5% post. Space them apart.)
+
+7. **What StashSmart helps you do** (Wallet, store loyalty card)
+   - Angle: Most people have their store's loyalty card. Fewer have it when they're at the register, on a keyring in the other coat. Wallet keeps them on your phone. Wallet last ran Nov 27.
+   - Headline: "71% of shoppers joined their store's loyalty program. Where's your card right now?"
+   - Source: FMI with The Hartman Group, U.S. Grocery Shopper Trends 2026: Holidays (Nov 17, 2026; 1,467 shoppers, Sept 21 to 28). 71% have joined their primary store's program when one is offered. https://perishablenews.com/retailfoodservice/fmi-holiday-shoppers-put-family-meals-first-lean-on-grocery-loyalty-programs-to-save/ (The 72% "essential to saving" stat from the same survey ran Nov 15, so use only 71%.)
+
+8. **Attention-grabbing hook** (number answer, Fri/Sat PM)
+   - Angle: Nobody makes just one pre-Christmas grocery run. Ask for the honest number, with a light nod to the List so the next run is the last one.
+   - Headline: "Be honest: how many grocery runs will you make before Christmas?"
+   - Source: none
+
+9. **Attention-grabbing hook** (tag someone, scene)
+   - Angle: Every house has the person who writes their name on the leftovers. Tag them. In the caption, label and date leftovers so everyone knows what's still good.
+   - Headline: "Tag the person who labels their leftovers so nobody else eats them."
+   - Source: none
+
+10. **Attention-grabbing hook** (one-word answer)
+    - Angle: Christmas dinner splits households. Ask ham, turkey, prime rib or something else, and keep it light. No stat (Instacart's Christmas data is from 2024 orders).
+    - Headline: "Christmas dinner at your place: ham, turkey or something else?"
+    - Source: none
+
 ## 2026-12-04
 
 Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall Sat Dec 12. Holiday baking peaks Dec 14 to 24, and November CPI comes out Thu Dec 10 at 8:30am ET, so check it for a fresh price headline that day. Per INSIGHTS.md, this week leans on myth-vs-fact and how-to hooks and on food-waste facts with one habit each, mostly on paper. App posts are kept to 3 of 10, each tied to a price or one concrete moment, with no Meals post. #3 or #4 would make a good short Reel or carousel. Off-limits (already posted): everything in posts/ through Dec 4. That includes the 2-hour rule, leftovers 3 to 4 days, the egg-freezing myth, soup times, ERS veg, beef and eggs, EPA 40% at home and EPA water, and ReFED 56% and 24%. No Wallet this week (it ran Nov 13 and Nov 27). News: FMI (Nov 12) found 45% of holiday celebrants are extremely or very concerned about rising holiday food prices, up 8 points from 2025, and 65% would like to use AI in holiday meal planning. ERS has food at home at +2.4% for 2026. Instacart's cookie report (Dec 1) shows gingerbread kits at +992%, icing +658% and sprinkles +420% from Dec 14 to 24.
@@ -129,65 +183,3 @@ Ideas for Nov 28 to Dec 4, the stretch between Thanksgiving and early December. 
     - Headline: "Tag the person who buys new vanilla every time they bake."
     - Source (caption stat): USDA ERS, Food Price Outlook (Nov 24, 2026): sugar and sweets forecast +6.5% in 2026. https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
     - Used: 2026-12-01 (PM; no stat in caption)
-
-## 2026-11-20
-
-Ideas for Nov 21 to 27, plus a couple that run into early December. Thanksgiving is Thu Nov 26, Black Friday Nov 27, Small Business Saturday Nov 28, Cyber Monday Nov 30, Giving Tuesday Dec 1, and Hanukkah starts the evening of Fri Dec 4. Per INSIGHTS.md: save the myth-vs-fact and one-word-answer hooks for Fri/Sat PM, keep app posts to one concrete annoying moment, vary the CTA. Already posted and off-limits: everything in posts/ through Nov 20 (FDA date labels, EPA freezer/0°F, FoodSafety.gov leftovers 3 to 4 days, AFBF $58.63, ReFED 950,000 tons, FMI 72% and 17%). News this week: October food-at-home CPI +0.4%, steak up almost 2%, coffee down about 3.5% (Grocery Dive, Nov 12); Circana says shoppers bought fewer units in October, turkey pounds down 15.1% (Supermarket News, Nov 18).
-
-1. **Food-waste fact** (positive)
-   - Angle: High prices made a lot of us smarter with food. More than half of households say grocery prices pushed them to waste less. "You're already doing it" tone, then a nod to the Pantry.
-   - Headline: "56% of households say grocery prices pushed them to waste less food."
-   - Source: ReFED and YouGov, American Households in 2026: Grocery Spending, Behavior Change, and Food Waste Reduction (1,000 U.S. households, January 2026, self-reported). https://refed.org/uploads/2026-refed-yougov-survey-report-final.pdf
-   - Used: 2026-11-21 (worded as "waste less than a year ago"; the 56% isn't attributed to prices in the coverage)
-
-2. **Attention-grabbing hook** (myth or fact, post Fri Nov 27 or Sat Nov 28 PM)
-   - Angle: "Myth or fact: once it's thawed, it can't go back in the freezer." Myth, if it thawed in the fridge (quality may dip a little). Saves the leftover raw bird, ground beef and rolls bought for Thursday.
-   - Headline: "Myth or fact: thawed food can never go back in the freezer."
-   - Source: USDA FSIS, The Big Thaw: Safe Defrosting Methods (food thawed in the refrigerator can be refrozen without cooking; some quality loss). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods (confirm wording on the live page before posting)
-   - Used: 2026-11-27 (cited FSIS Freezing and Food Safety: fridge-thawed food can be refrozen without cooking; cold water or microwave thawed, cook first)
-
-3. **What StashSmart helps you do** (Wallet, Black Friday Nov 27)
-   - Angle: The coupon you clipped is on the kitchen counter and you're at register 4. Wallet keeps loyalty cards and coupons on your phone. Marigold on the $0.00.
-   - Headline: "The coupon on your kitchen counter saves you $0.00."
-   - Source: none
-   - Used: 2026-11-27 (headline: "What the coupon on your kitchen counter saves you." with $0.00 highlight)
-
-4. **Attention-grabbing hook** (one-word answer, Fri Nov 27 PM)
-   - Angle: Leftover pie for breakfast the morning after Thanksgiving. Yes or no. Light, no stat, "save this for next year" or "tag your pie-for-breakfast person" CTA.
-   - Headline: "Pie for breakfast the day after Thanksgiving. Yes or no?"
-   - Source: none
-
-5. **What StashSmart helps you do** (Pantry expiry alerts, Nov 28 to 30)
-   - Angle: The half carton of heavy cream, the open cranberry sauce, the extra celery. Thursday's odds and ends get a heads-up 48 hours before they turn.
-   - Headline: "Leftover cream from Thursday? Get a heads-up 48 hours before it turns."
-   - Source: none
-
-6. **Attention-grabbing hook** (poll, post Nov 21 to 24)
-   - Angle: More people are cooking the turkey from scratch this year. Scratch or store-bought: one-word answer.
-   - Headline: "59% of hosts plan to cook their turkey from scratch this year."
-   - Source: FMI, Nov 12 media briefing on U.S. Grocery Shopper Trends 2026: Holidays (59% plan to prepare the turkey from scratch, up 16 points from fall 2025), via The Shelby Report, Nov 16, 2026. https://theshelbyreport.com/2026/11/16/food-prices-tick-higher-as-shoppers-protect-holiday-meal-fmi-says/ (check the wording: it may be "shoppers serving turkey", not "hosts")
-   - Used: 2026-11-21 (worded as "turkey shoppers"; FMI: among shoppers planning a turkey)
-
-7. **What StashSmart helps you do** (List + "Do I have this?", post Dec 1 to 3)
-   - Angle: Latke night needs potatoes, onions and a lot of oil, and there's probably half a bottle of oil already in the cabinet. Check before you buy. Keep it warm and inclusive, no religious claims.
-   - Headline: "Hanukkah starts Dec. 4. Check for oil before you buy another bottle."
-   - Source: Hebcal, Chanukah 2026 (begins at sundown Fri Dec 4). https://www.hebcal.com/holidays/chanukah-2026
-   - Used: 2026-12-02 (PM; Hebcal confirmed sundown Fri Dec 4)
-
-8. **Food-waste fact**
-   - Angle: Wasted food doesn't just cost money; in the landfill it turns into methane fast. Keep it calm and practical: eat the leftovers, freeze what you won't.
-   - Headline: "Food waste makes up 58% of the methane escaping U.S. landfills."
-   - Source: U.S. EPA, Quantifying Methane Emissions from Landfilled Food Waste (Oct 2023): about 58% of fugitive methane emissions from municipal solid waste landfills are from landfilled food waste. https://www.epa.gov/land-research/quantifying-methane-emissions-landfilled-food-waste
-   - Used: 2026-11-22
-
-9. **Food-waste fact** (post near Giving Tuesday, Dec 1)
-   - Angle: Canned food lasts a lot longer than people think, so the cans at the back of the pantry are dinner, not trash. Caption: use them or donate the unopened ones to a food drive (no dented, bulging or rusted cans).
-   - Headline: "Canned beans and vegetables keep 2 to 5 years on the shelf."
-   - Source: USDA FSIS, Shelf-Stable Food Safety (low-acid canned goods 2 to 5 years; high-acid such as tomatoes and fruit 12 to 18 months). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/shelf-stable-food
-   - Used: 2026-11-23 (Thanksgiving angle: canned pumpkin and green beans)
-
-10. **What StashSmart helps you do** (Family plan)
-    - Angle: Two people, two separate store runs, four gallons of milk. One shared List and Pantry for up to 4 people. Caption can include the plan price line.
-    - Headline: "Two of you stopped at the store. Now you own four gallons of milk."
-    - Source: none (pricing from PLAYBOOK.md: Family $3.99/month for up to 4 people)
-    - Used: 2026-11-22 (headline changed to three gallons)
