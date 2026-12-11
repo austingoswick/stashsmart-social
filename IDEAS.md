@@ -39,7 +39,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
 7. **What StashSmart helps you do** (Wallet, store loyalty card)
    - Angle: Most people have their store's loyalty card. Fewer have it when they're at the register, on a keyring in the other coat. Wallet keeps them on your phone. Wallet last ran Nov 27.
    - Headline: "71% of shoppers joined their store's loyalty program. Where's your card right now?"
-   - Source: FMI with The Hartman Group, U.S. Grocery Shopper Trends 2026: Holidays (Nov 17, 2026; 1,467 shoppers, Sept 21 to 28). 71% have joined their primary store's program when one is offered. https://perishablenews.com/retailfoodservice/fmi-holiday-shoppers-put-family-meals-first-lean-on-grocery-loyalty-programs-to-save/ (The 72% "essential to saving" stat from the same survey ran Nov 15, so use only 71%.)
+   - Source: FMI with The Hartman Group, U.S. Grocery Shopper Trends 2026: Holidays (Nov 17, 2026; 1,467 shoppers, Sept 21 to 28). 71% have joined their primary store's program when one is offered. https://perishablenews.com/retailfoodservice/fmi-holiday-shoppers-put-family-meals-first-lean-on-grocery-loyalty-programs-to-save/ (The 72% "essential to saving" stat from the same survey ran Nov 17, so use only 71%.)
 
 8. **Attention-grabbing hook** (number answer, Fri/Sat PM)
    - Angle: Nobody makes just one pre-Christmas grocery run. Ask for the honest number, with a light nod to the List so the next run is the last one.
