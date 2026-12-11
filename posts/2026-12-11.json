@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-11",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-11/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Save this",
+    "headline": "A spot of mold on hard cheese? Cut at least 1 inch around it. Keep the rest.",
+    "body": "Soft cheese like brie is different. If it gets moldy, it goes.",
+    "tip": "Extra party cheddar? Freeze it, then shred it into cooking later.",
+    "source": "Clemson Cooperative Extension, Home & Garden Information Center"
+   },
+   "caption": "The party's over, and there's half a block of cheddar in the fridge with one fuzzy little spot on the corner. Don't toss it.\n\nClemson Cooperative Extension says hard cheese can be saved. Cut away at least 1 inch around and below the mold, keep the knife out of the spot, and wrap the rest back up. Soft cheese like brie is different. If it gets moldy, it goes.\n\nMore than you'll eat? Cheese keeps 2 to 6 months frozen. Thawed, it's best shredded into cooking, so think mac and cheese night. 🧊\n\nWhat's left on your cheese board right now?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "Clemson Cooperative Extension, Home & Garden Information Center, Handling of Cheese for Safety & Quality (rev. 2008): hard cheese, \"Remove at least 1-inch around and below the mold spot\", keep the knife out of the mold; discard soft cheese with mold; freeze in pieces of a half-pound or less, store at 0 °F for two to six months, thawed cheese best crumbled or shredded in cooked dishes. Confirmed on the live page 2026-12-11. https://hgic.clemson.edu/factsheet/handling-of-cheese-for-safety-quality/ . No IDEAS.md idea left unused for this week; new idea following INSIGHTS.md (holiday tip with a clear keep-or-toss rule).",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-11/pm.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Tag someone",
+    "headline": "Tag the person who ran in for milk and came back with everything but milk.",
+    "body": "Two bags, a rotisserie chicken and a pine candle. The milk is still at the store."
+   },
+   "caption": "Every house has one. They're just running in for milk, real quick.\n\nForty minutes later they're back with two bags. Crackers, a rotisserie chicken, a candle that smells like pine, cookies for some reason. No milk.\n\nNo judgment. We've all been that person at least once. It's a big reason we're building StashSmart, with a List that's right there on your phone when you walk in. Coming soon to iPhone. 🥛\n\nTag your milk-run person. Or admit it's you.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "none (scene-based tag-someone hook per INSIGHTS.md, Friday PM; no stats)",
+   "status": "drafted"
+  }
+ ]
+}
