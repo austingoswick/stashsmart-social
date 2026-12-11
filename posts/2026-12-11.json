@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "status": "drafted",
+ "status": "approved",
  "posts": [
   {
    "slot": "am",
@@ -17,7 +17,8 @@
    },
    "caption": "The party's over, and there's half a block of cheddar in the fridge with one fuzzy little spot on the corner. Don't toss it.\n\nClemson Cooperative Extension says hard cheese can be saved. Cut away at least 1 inch around and below the mold, keep the knife out of the spot, and wrap the rest back up. Soft cheese like brie is different. If it gets moldy, it goes.\n\nMore than you'll eat? Cheese keeps 2 to 6 months frozen. Thawed, it's best shredded into cooking, so think mac and cheese night. 🧊\n\nWhat's left on your cheese board right now?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "Clemson Cooperative Extension, Home & Garden Information Center, Handling of Cheese for Safety & Quality (rev. 2008): hard cheese, \"Remove at least 1-inch around and below the mold spot\", keep the knife out of the mold; discard soft cheese with mold; freeze in pieces of a half-pound or less, store at 0 °F for two to six months, thawed cheese best crumbled or shredded in cooked dishes. Confirmed on the live page 2026-12-11. https://hgic.clemson.edu/factsheet/handling-of-cheese-for-safety-quality/ . No IDEAS.md idea left unused for this week; new idea following INSIGHTS.md (holiday tip with a clear keep-or-toss rule).",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   },
   {
    "slot": "pm",
@@ -32,7 +33,9 @@
    },
    "caption": "Every house has one. They're just running in for milk, real quick.\n\nForty minutes later they're back with two bags. Crackers, a rotisserie chicken, a candle that smells like pine, cookies for some reason. No milk.\n\nNo judgment. We've all been that person at least once. It's a big reason we're building StashSmart, with a List that's right there on your phone when you walk in. Coming soon to iPhone. 🥛\n\nTag your milk-run person. Or admit it's you.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "none (scene-based tag-someone hook per INSIGHTS.md, Friday PM; no stats)",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   }
- ]
+ ],
+ "approved_by": "auto-approval granted by Austin 2026-11-24"
 }
