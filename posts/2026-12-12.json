@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "status": "drafted",
+ "status": "approved",
  "posts": [
   {
    "slot": "am",
@@ -17,7 +17,8 @@
    },
    "caption": "You made enough for twelve. Eight showed up. Now the fridge is full of foil.\n\nA new Ohio State study looked at Thanksgiving week and found hosts threw out 78% more food than households that skipped the holiday. Produce was the biggest share.\n\nChristmas is two weeks away, so here's the easy fix. Stack a few containers by the door before guests arrive and send everyone home with a plate. 37% of hosts already do it. 🍗\n\nAre you hosting this year?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "Ohio State News, Nov 16, 2026, on Li and Roe, journal Waste (Oct 2026): 'Those who only hosted discarded 78% more and those who only attended tossed 59% more food than non-celebrants'; '37% of hosts sent their guests home with to-go containers'; 'Produce accounted for the greatest amount of Thanksgiving week food waste.' Confirmed on the live page 2026-12-12. https://news.osu.edu/node/23315 . IDEAS.md 2026-12-11 #1. New stat, not used before.",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   },
   {
    "slot": "pm",
@@ -32,7 +33,9 @@
    },
    "caption": "Two weeks out from Christmas, and the grocery store is about to become a second home.\n\nThere's the big shop, the run for whatever got missed in the big shop, and the one on the 24th when someone realizes there's no cream for the coffee.\n\nSo be honest. How many runs are you making before Christmas? Just drop a number. Ours is three, and one of them will be for something we forgot. 🥫\n\nWe're building StashSmart so the List on your phone catches it the first time. Coming soon to iPhone.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "none (number-answer 'be honest' hook, IDEAS.md 2026-12-11 #8, Saturday PM; cyan for style mix per INSIGHTS.md)",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   }
- ]
+ ],
+ "approved_by": "auto-approval granted by Austin 2026-11-24"
 }
