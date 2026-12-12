@@ -10,6 +10,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: Hosting means more waste, mostly because nobody knows how much guests will eat. Habit: have containers ready and send guests home with a plate. 37% of hosts already do it.
    - Headline: "Thanksgiving hosts tossed 78% more food. Send guests home with a container."
    - Source: Li and Roe (Ohio State), "Talking Turkey: Residential Food Waste and Thanksgiving," *Waste* 4(4):36, Oct 16, 2026. Hosts wasted 78% more than households that neither hosted nor attended, and 37% of hosts send guests home with leftovers. https://www.mdpi.com/2813-0391/4/4/36 (Couldn't open MDPI on Dec 11. Figures confirmed via https://www.consumeraffairs.com/news/thanksgiving-food-waste-adds-up-a-little-planning-could-make-a-big-difference-112326.html and https://studyfinds.com/nearly-1-in-5-cooks-toss-food-before-thanksgiving-dinner-even-starts/. Skip the "1 in 5 clear the fridge" stat, which is too close to the Dec 5 ReFED 42% post.)
+   - Used: 2026-12-12 (AM; Ohio State News page confirmed 78% vs non-celebrants, 37% to-go containers, produce largest share)
 
 2. **Food-waste fact** (produce, price hook)
    - Angle: Produce is what gets wasted most at holiday meals, and it's the grocery category rising fastest. Habit: buy salad greens and herbs last, two days out, not a week ahead.
@@ -45,6 +46,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: Nobody makes just one pre-Christmas grocery run. Ask for the honest number, with a light nod to the List so the next run is the last one.
    - Headline: "Be honest: how many grocery runs will you make before Christmas?"
    - Source: none
+   - Used: 2026-12-12 (PM)
 
 9. **Attention-grabbing hook** (tag someone, scene)
    - Angle: Every house has the person who writes their name on the leftovers. Tag them. In the caption, label and date leftovers so everyone knows what's still good.
