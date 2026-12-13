@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "status": "drafted",
+ "status": "approved",
  "posts": [
   {
    "slot": "am",
@@ -16,7 +16,8 @@
    },
    "caption": "Sunday morning question while the coffee kicks in.\n\nChristmas dinner at your place. Is it ham, turkey or something else entirely?\n\nSome houses do prime rib. Some do tamales, or lasagna, or breakfast for dinner because everyone's tired by then. No wrong answers here. We just want to know what's on the table.\n\nOne word in the comments. 🍗\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "none (one-word answer hook, IDEAS.md 2026-12-11 #10, no stat)",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   },
   {
    "slot": "pm",
@@ -32,7 +33,9 @@
    },
    "caption": "One of you is already at the store. The other is at home, staring at the counter, and suddenly remembers the dinner rolls.\n\nUsually that means a call that goes to voicemail and a second trip on the way home.\n\nWith the StashSmart Family plan, up to 4 people in your house share one List. Add the rolls from the kitchen and they're on the phone in the cart before checkout. 🙌\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon to iPhone.\n\nWhat's the thing your family always remembers too late?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "none (Family plan shared List moment, IDEAS.md 2026-12-11 #5; pricing from PLAYBOOK.md; PM slot and family moment per INSIGHTS.md)",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   }
- ]
+ ],
+ "approved_by": "auto-approval granted by Austin 2026-11-24"
 }
