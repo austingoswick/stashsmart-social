@@ -31,6 +31,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: One of you is already in the store on Dec 23, and the other just remembered the rolls. Put them on the shared List and they show up on the phone in the cart. This is a different moment from the potatoes, milk and coffee-text posts. Caption can include the plan price line.
    - Headline: "You remembered the rolls. Good thing they're already in the cart."
    - Source: none (pricing from PLAYBOOK.md: Family $3.99/month for up to 4 people)
+   - Used: 2026-12-13 (PM)
 
 6. **What StashSmart helps you do** ("Do I have this?", baking week)
    - Angle: Eggs are cheaper than a year ago, but baking day still stalls when you're two short. Check the carton count before the store, not halfway through the recipe.
@@ -57,6 +58,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
     - Angle: Christmas dinner splits households. Ask ham, turkey, prime rib or something else, and keep it light. No stat (Instacart's Christmas data is from 2024 orders).
     - Headline: "Christmas dinner at your place: ham, turkey or something else?"
     - Source: none
+    - Used: 2026-12-13 (AM)
 
 ## 2026-12-04
 
