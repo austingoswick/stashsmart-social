@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-14",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-14/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Did you know",
+    "highlight": "$762.00",
+    "headline": "That's what each of us spends in a year on food that ends up wasted.",
+    "body": "Pick one night a week to cook what's already in the fridge.",
+    "tip": "Start this week, before the Christmas shop.",
+    "source": "ReFED, 2026 U.S. Food Waste Report (2024 data, in and out of the home)"
+   },
+   "caption": "Here's a number worth knowing before the big Christmas shop.\n\nReFED's latest U.S. food waste report says each of us spends more than $762.00 a year on food that never gets eaten. That counts food at home and eating out. 💰\n\nThe easiest way to keep some of that: one night a week, cook from what's already in the fridge. The half bag of spinach, the last two eggs, the rice from Thursday. No new groceries that night.\n\nStart this week, before the Christmas run.\n\nWhat could you make tonight with what's in there right now?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "ReFED, Progress on the Plate: 2026 U.S. Food Waste Report (Apr 2026; 2024 data): consumers 'spend more than $762 (in and out of the home) per person every year on food that goes to waste.' Confirmed in the report PDF 2026-12-14: https://refed.org/uploads/2026-food-waste-report-design-final-1.pdf . Also via Sustainable America summary. IDEAS.md 2026-12-11 #3. New stat, not used before.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-14/pm.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Tag them",
+    "headline": "Is there someone in your house who writes their name on the leftovers?",
+    "body": "Honestly, they're onto something. A name and a date on the lid means everyone knows whose it is and if it's still good.",
+    "tip": "Keep a marker and tape by the containers."
+   },
+   "caption": "There's a container in someone's fridge right now with a name on the lid in Sharpie. Maybe a \"don't\" underneath it.\n\nWe laughed too, but they're onto something. Put a name and the date on leftovers and nobody has to guess on day four. Everyone knows whose it is and if it's still good.\n\nKeep a marker and a roll of tape by the containers. That's the whole trick. 🥫\n\nTag the leftover labeler in your house. We know you have one.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "none (tag-someone scene hook, IDEAS.md 2026-12-11 #9, no stat; headline reworded so it doesn't open like the Dec 8 and Dec 11 tag posts)",
+   "status": "drafted"
+  }
+ ]
+}

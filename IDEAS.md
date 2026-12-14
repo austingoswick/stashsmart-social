@@ -21,6 +21,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: The yearly cost of wasted food, per person, is about a Christmas dinner several times over. Habit: one "use it up" dinner a week, starting this week.
    - Headline: "We each spend over $762.00 a year on food that ends up wasted."
    - Source: ReFED, 2026 U.S. Food Waste Report. Consumers spend more than $762 per person per year, in and out of the home, on food that goes to waste. https://refed.org/uploads/2026-food-waste-report-design-final-1.pdf (Not posted yet. The 950,000-ton figure from the same report ran Nov 20.)
+   - Used: 2026-12-14 (AM; report PDF confirmed "more than $762 (in and out of the home) per person every year")
 
 4. **Attention-grabbing hook** (keep-or-freeze, "save this", post Dec 16 to 18)
    - Angle: Ham is the centerpiece for a lot of Christmas tables, and leftovers come in big. Store-wrapped slices, half or spiral cut keep 3 to 5 days in the fridge. Freeze the rest the day after, and save the bone for soup.
@@ -53,6 +54,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: Every house has the person who writes their name on the leftovers. Tag them. In the caption, label and date leftovers so everyone knows what's still good.
    - Headline: "Tag the person who labels their leftovers so nobody else eats them."
    - Source: none
+   - Used: 2026-12-14 (PM; headline reworded as a question)
 
 10. **Attention-grabbing hook** (one-word answer)
     - Angle: Christmas dinner splits households. Ask ham, turkey, prime rib or something else, and keep it light. No stat (Instacart's Christmas data is from 2024 orders).
