@@ -16,6 +16,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: Produce is what gets wasted most at holiday meals, and it's the grocery category rising fastest. Habit: buy salad greens and herbs last, two days out, not a week ahead.
    - Headline: "Produce is what we waste most at the holidays. It's up 6.7%."
    - Source: BLS, CPI November 2026 (Dec 10, 2026). Fruits and vegetables were +6.7% over 12 months (unadjusted). https://www.bls.gov/news.release/cpi.nr0.htm The "most wasted" half is from the Ohio State study above, where produce accounted for the largest share of Thanksgiving food waste (via ConsumerAffairs, link in #1). Say "at Thanksgiving" in the caption.
+   - Used: 2026-12-15 (AM; BLS Nov CPI archive page confirmed fruits and vegetables +6.7%)
 
 3. **Food-waste fact** (money, marigold on the figure)
    - Angle: The yearly cost of wasted food, per person, is about a Christmas dinner several times over. Habit: one "use it up" dinner a week, starting this week.
@@ -38,6 +39,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: Eggs are cheaper than a year ago, but baking day still stalls when you're two short. Check the carton count before the store, not halfway through the recipe.
    - Headline: "Eggs cost 11.8% less than last year. Still, count the carton first."
    - Source: BLS, CPI November 2026 (Dec 10, 2026). Eggs were -11.8% over 12 months (Table 2, unadjusted). https://www.bls.gov/news.release/cpi.nr0.htm (Different stat from the Nov 28 ERS -29.5% post. Space them apart.)
+   - Used: 2026-12-15 (PM; BLS Nov CPI Table 2 confirmed eggs -11.8%)
 
 7. **What StashSmart helps you do** (Wallet, store loyalty card)
    - Angle: Most people have their store's loyalty card. Fewer have it when they're at the register, on a keyring in the other coat. Wallet keeps them on your phone. Wallet last ran Nov 27.
