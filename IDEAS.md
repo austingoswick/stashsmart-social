@@ -28,6 +28,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: Ham is the centerpiece for a lot of Christmas tables, and leftovers come in big. Store-wrapped slices, half or spiral cut keep 3 to 5 days in the fridge. Freeze the rest the day after, and save the bone for soup.
    - Headline: "Spiral ham: 3 to 5 days in the fridge, up to 2 months frozen."
    - Source: FoodSafety.gov, Cold Food Storage Chart. Ham, cooked, store-wrapped, slices, half or spiral cut: refrigerator 3 to 5 days, freezer 1 to 2 months. A whole ham keeps 1 week in the fridge. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (Confirmed Dec 11.)
+   - Used: 2026-12-16 (AM; chart re-confirmed, headline says "up to 2 months frozen")
 
 5. **What StashSmart helps you do** (Family plan shared List, Christmas run)
    - Angle: One of you is already in the store on Dec 23, and the other just remembered the rolls. Put them on the shared List and they show up on the phone in the cart. This is a different moment from the potatoes, milk and coffee-text posts. Caption can include the plan price line.
@@ -45,6 +46,7 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
    - Angle: Most people have their store's loyalty card. Fewer have it when they're at the register, on a keyring in the other coat. Wallet keeps them on your phone. Wallet last ran Nov 27.
    - Headline: "71% of shoppers joined their store's loyalty program. Where's your card right now?"
    - Source: FMI with The Hartman Group, U.S. Grocery Shopper Trends 2026: Holidays (Nov 17, 2026; 1,467 shoppers, Sept 21 to 28). 71% have joined their primary store's program when one is offered. https://perishablenews.com/retailfoodservice/fmi-holiday-shoppers-put-family-meals-first-lean-on-grocery-loyalty-programs-to-save/ (The 72% "essential to saving" stat from the same survey ran Nov 17, so use only 71%.)
+   - Used: 2026-12-16 (PM; Perishable News copy of the FMI release confirmed 71% "when one is offered")
 
 8. **Attention-grabbing hook** (number answer, Fri/Sat PM)
    - Angle: Nobody makes just one pre-Christmas grocery run. Ask for the honest number, with a light nod to the List so the next run is the last one.

@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-16",
+ "status": "approved",
+ "approved_by": "auto-approval granted by Austin 2026-11-24",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-16/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Save this",
+    "headline": "Spiral ham: 3 to 5 days in the fridge, up to 2 months frozen.",
+    "body": "That's for store-wrapped ham that's sliced, half or spiral cut. A whole cooked ham gets 1 week in the fridge.",
+    "tip": "Freeze the extra on the 26th, in dinner-size bags.",
+    "source": "FoodSafety.gov, Cold Food Storage Chart"
+   },
+   "caption": "The ham was the star on the 25th. By the 28th it's a foil tent in the fridge and everyone's tired of sandwiches.\n\nQuick rule worth saving. A store-wrapped ham that's sliced, half or spiral cut keeps 3 to 5 days in the fridge, per FoodSafety.gov. A whole cooked ham gets about a week.\n\nWhatever won't get eaten by then, freeze on the 26th in dinner-size bags. It keeps its best quality for 1 to 2 months in there. 🧊\n\nSend this to whoever's carving the ham this year.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "FoodSafety.gov, Cold Food Storage Chart, Ham: 'Cooked, store-wrapped, slices, half, or spiral cut' refrigerator 3 to 5 days, freezer 1 to 2 months; 'Cooked, store-wrapped, whole' refrigerator 1 week. Freezer times are for quality. Confirmed 2026-12-16 at https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . IDEAS.md 2026-12-11 #4. New stat.",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "what the app helps you do",
+   "image": "images/2026-12-16/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Wallet",
+    "headline": "71% of shoppers joined their main store's loyalty program. Where's the card?",
+    "body": "Wallet keeps your store cards on your phone, so they're with you at the register.",
+    "tip": "Know what you have. Buy what you need.",
+    "source": "FMI and The Hartman Group, U.S. Grocery Shopper Trends 2026: Holidays"
+   },
+   "caption": "You're at the register with a full cart and the cashier asks for your rewards number. The card's on a keyring. In your other coat. At home.\n\nMost of us signed up. 71% of shoppers have joined the loyalty program at their main store when it offers one, according to FMI's holiday shopper survey this fall.\n\nHaving the card on you is the hard part. Wallet in StashSmart keeps your store loyalty cards on your phone, so they come along every time. Coming soon to iPhone.\n\nWhere does your store card live right now? Keyring, wallet or somewhere in the car?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "FMI with The Hartman Group, U.S. Grocery Shopper Trends 2026: Holidays (survey Sept 21 to 28, 2026, 1,467 U.S. grocery shoppers): '71% of shoppers have joined the loyalty program at their primary store when one is offered.' Confirmed 2026-12-16 via https://perishablenews.com/retailfoodservice/fmi-holiday-shoppers-put-family-meals-first-lean-on-grocery-loyalty-programs-to-save/ (Nov 17, 2026). Wallet feature from PLAYBOOK.md. IDEAS.md 2026-12-11 #7. Different stat from the Nov 17 72% post.",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  }
+ ]
+}
