@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-17",
+ "status": "approved",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-17/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Be honest",
+    "headline": "How full is your fridge right now, from 1 to 10?",
+    "body": "A week out from Christmas, the ham, the pies and the extra milk all need a shelf.",
+    "tip": "Cook from the front shelf this week to make room."
+   },
+   "caption": "Opened the fridge last night and had to hold the yogurt in place just to get the door shut again. A week out from Christmas and it's already a game of Tetris.\n\nSo, be honest. How full is yours right now, from 1 to 10?\n\nSmall thing that helps: cook from the front shelf this week. The half bag of spinach, the last bit of cheese. Every dinner you make from what's already there is a little more room for the ham.\n\nDrop your number below. 🧊\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Own idea (all IDEAS.md 2026-12-11 ideas used). A FoodSafety.gov gravy keep-or-freeze rule was considered and dropped: Minnesota Dept. of Health (2007) says 1 to 2 days refrigerated, Penn State Extension (2025) says 3 to 4 days, so it couldn't be confirmed.",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "what the app helps you do",
+   "image": "images/2026-12-17/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Family plan",
+    "headline": "Christmas week dinners, planned once and on everyone's phone.",
+    "body": "Save recipes to a date in Meals. Everyone on your Family plan sees the week.",
+    "tip": "Whoever gets home first knows what to start."
+   },
+   "caption": "Christmas week gets busy. Somebody's picking up a cousin from the airport, somebody's wrapping in the back room, and at 6pm four people are standing in the kitchen asking what's for dinner.\n\nWith the Family plan, you save recipes to a date in Meals once and the whole house sees them on their own phone. Whoever gets home first knows what to start.\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon to iPhone.\n\nWho asks \"what's for dinner\" first in your house?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Features and pricing from PLAYBOOK.md (Meals: save recipes to a date; Family plan shared meal schedule for up to 4 people; $2.99/$3.99 per month after 30-day free trial). Family-moment app framing per INSIGHTS.md week of Nov 30. Different moment from the potatoes (Dec 6), butter (Dec 10) and rolls (Dec 13) Family plan posts.",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  }
+ ],
+ "approved_by": "auto-approval granted by Austin 2026-11-24"
+}
