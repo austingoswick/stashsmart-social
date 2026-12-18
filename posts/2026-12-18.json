@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-18",
+ "status": "approved",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-18/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Save this",
+    "headline": "Deli-sliced lunch meat keeps 3 to 5 days. An unopened pack keeps 2 weeks.",
+    "body": "So the party tray goes first, and the backup pack can wait in the drawer.",
+    "tip": "Open one pack at a time. Freeze what you won't get to.",
+    "source": "FoodSafety.gov, Cold Food Storage Chart"
+   },
+   "caption": "Somebody bought deli turkey for the party. Somebody else bought deli turkey for the party. Now there are four packs in the meat drawer and a week to go.\n\nHere's the rule worth saving. Deli-sliced or opened lunch meat keeps 3 to 5 days in the fridge, per FoodSafety.gov. An unopened pack keeps 2 weeks.\n\nSo open one pack at a time and leave the rest sealed. If you won't get to it, it freezes for 1 to 2 months. 🍗\n\nWhat's the thing that always gets bought twice at your house?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "FoodSafety.gov, Cold Food Storage Chart (confirmed 2026-12-18): Luncheon meat, opened package or deli sliced: refrigerator 3 to 5 days, freezer 1 to 2 months; unopened package: refrigerator 2 weeks, freezer 1 to 2 months. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . Own idea (all IDEAS.md 2026-12-11 ideas used).",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-18/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Tag someone",
+    "headline": "Tag the person who taste-tests the cookies before they cool.",
+    "body": "Two are gone before they hit the rack. Every kitchen has one.",
+    "tip": "Freeze half once they're cool. Nobody looks there."
+   },
+   "caption": "Every kitchen has one this time of year. The cookies come out of the oven, and two are gone before they ever make it to the rack.\n\n\"Quality control,\" they say. With crumbs on their sweater.\n\nTag your cookie tester. Or admit it's you. That's allowed too.\n\nSmall tip if the batch keeps shrinking: freeze half once they've cooled. Baked cookies hold up fine in the freezer, and nobody goes looking in there.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Scene-based tag-someone hook for Friday PM per INSIGHTS.md (week of Nov 30). Own idea. Freezer line kept general (no storage time given).",
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
+  }
+ ],
+ "approved_by": "auto-approval granted by Austin 2026-11-24"
+}
