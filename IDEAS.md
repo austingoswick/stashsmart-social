@@ -15,6 +15,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
    - Angle: Almost none of the food we waste at home gets composted. Habit: keep a freezer bag for veggie ends, peels and herb stems, then make stock with it after the holidays. That gives the stat an everyday hook, per INSIGHTS.md.
    - Headline: "96% of food wasted at home goes to landfills, incinerators or sewers."
    - Source: U.S. EPA, Reducing Wasted Food at Home: in 2019, about 96% of wasted household food went to landfills, combustion facilities or the sewer system, and the remainder was composted. https://www.epa.gov/recycle/reducing-wasted-food-home (Caption should say "in 2019".)
+   - Used: 2026-12-19 (AM; EPA page confirmed about 96% in 2019)
 
 3. **Attention-grabbing hook** (keep-or-freeze, "save this", post Dec 24 to 26)
    - Angle: Every house ends up with half a pie. Pumpkin and pecan keep 3 to 4 days in the fridge after baking and 1 to 2 months frozen. Freeze slices on a tray, then bag them.
@@ -25,6 +26,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
    - Angle: The main dish decides the bill, so don't pay twice for the sides you already have. Check the butter, potatoes and spices in the Pantry before the last big run. Marigold goes on $126.95.
    - Headline: "Christmas dinner for 8: $51.79 with ham, $126.95 with rib roast."
    - Source: Ohio State CFAES, "Christmas dinner for eight: $52 or $127?" (Dec 7, 2026; Alexis Villacis; prices from 4,600+ stores). Ham is $51.79, turkey $52.25, chuck roast $73.57 and rib roast $126.95, with potatoes, green beans, rolls, butter and pumpkin pie. https://cfaes.osu.edu/news/christmas-dinner-eight-52-or-127
+   - Used: 2026-12-19 (PM; CFAES page confirmed all four prices; cinnamon/stock moment instead of butter/potatoes)
 
 5. **Attention-grabbing hook** (New Year, number or one-word answer, post Dec 26 to 31)
    - Angle: Saving money is a top 2027 resolution, and the easiest place to start is the food you already bought. Ask: what's one thing you'll stop buying twice? Tip: shop the fridge first in January.
