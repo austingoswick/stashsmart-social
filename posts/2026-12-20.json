@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "status": "drafted",
+ "status": "approved",
  "posts": [
   {
    "slot": "am",
@@ -16,7 +16,8 @@
    },
    "caption": "Five days out, and every house already has its Christmas morning thing. Some of you are cinnamon roll people. Some do the big egg casserole. Some go straight for cold pizza and nobody's sorry about it.\n\nIf yours is a casserole, put it together the night before. Christmas morning should be the oven and the coffee, not chopping peppers in your pajamas. 🙌\n\nSo settle it in one word. What's on the table at your place Christmas morning?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "No stat. One-word-answer question (INSIGHTS.md). New idea, not from IDEAS.md (remaining hooks are tagged for Dec 24 to 31).",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   },
   {
    "slot": "pm",
@@ -32,7 +33,9 @@
    },
    "caption": "Someone in your house finished the eggnog. Then they put the empty carton back in the fridge. You find out when you go to pour some.\n\nSame story with the milk, the creamer and the last two eggs.\n\nWith the StashSmart Family plan, up to 4 people share one List. Whoever finishes it adds it from their phone right there, so it's on the list before the next store run. 🥛\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon to iPhone.\n\nWho's the empty-carton person at your place? Tag them.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "No stat. Pricing from PLAYBOOK.md. IDEAS.md 2026-12-18 #7.",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   }
- ]
+ ],
+ "approved_by": "auto-approval granted by Austin 2026-11-24"
 }
