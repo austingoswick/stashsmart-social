@@ -42,6 +42,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
    - Angle: Somebody finished the eggnog (or the milk, or the coffee creamer) and put the empty carton back. With the Family plan, whoever finishes it adds it to the shared List from their phone. This is a different moment from the potatoes, rolls, butter and milk-run posts. The caption can include the plan price line.
    - Headline: "Whoever finishes the eggnog puts it on the list. House rule."
    - Source: none (pricing from PLAYBOOK.md: 1 month free, then $2.99/month. Family: $3.99/month for up to 4 people.)
+   - Used: 2026-12-20 (PM)
 
 8. **Attention-grabbing hook** (tag someone, scene, post Dec 24 or 25 PM)
    - Angle: Every family has someone already planning tomorrow's leftover sandwich before dinner's over. Tag them. The caption can slip in a quick tip: get leftovers into the fridge within two hours (keep it to a phrase, since the 2-hour rule already ran).
