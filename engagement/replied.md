@@ -11,3 +11,4 @@
 - 2026-12-17: comment check skipped, Windsor reads still paused (Free plan allows 1 connected account, 2 connected)
 - 2026-12-18: comment check skipped, Windsor reads still paused (Free plan allows 1 connected account, 2 connected)
 - 2026-12-19: comment check skipped, Windsor reads still paused (Free plan allows 1 connected account, 2 connected)
+- 2026-12-20: comment check skipped, Windsor reads still paused (Free plan allows 1 connected account, 2 connected)
