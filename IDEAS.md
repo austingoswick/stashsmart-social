@@ -58,6 +58,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
     - Angle: The fridge is about to be packed. Habit: check it's at 40°F or below before the big meal (a cheap fridge thermometer helps), and leave space so cold air can move.
     - Headline: "Is your fridge at 40°F or below? Check before the leftovers go in."
     - Source: U.S. EPA, Reducing Wasted Food at Home ("40 °F or below"), https://www.epa.gov/recycle/reducing-wasted-food-home , and the FoodSafety.gov Cold Food Storage Chart header (refrigerator 40°F/4°C or below), https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (The air-circulation tip is general guidance, so keep it unattributed or confirm it before naming a source.)
+    - Used: 2026-12-21 (AM; EPA 40 °F and warmest-door lines and FDA thermometer/0 °F freezer page confirmed; air-circulation tip left out)
 
 ## 2026-12-11
 

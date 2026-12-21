@@ -1,0 +1,42 @@
+{
+    "date": "2026-12-21",
+    "status": "approved",
+    "posts": [
+        {
+            "slot": "am",
+            "time": "08:00",
+            "pillar": "food-waste fact",
+            "image": "images/2026-12-21/am.jpg",
+            "image_spec": {
+                "style": "paper",
+                "kicker": "Before the big meal",
+                "headline": "Is your fridge at 40\u00b0F or below? Check before the leftovers go in.",
+                "body": "A cheap appliance thermometer tells you overnight. The door is the warmest spot, so keep milk and eggs on a shelf.",
+                "tip": "Freezer goal: 0\u00b0F.",
+                "source": "U.S. EPA and U.S. FDA food storage guidance"
+            },
+            "caption": "Most of us have never checked what temperature the fridge actually runs at. We just trust the little dial that's been on 4 since we moved in.\n\nThis is a good week to find out. The EPA and FDA both say 40\u00b0F or below for the fridge and 0\u00b0F for the freezer. A cheap appliance thermometer on the middle shelf tells you overnight.\n\nOne more thing while you're in there: the door is the warmest spot, so milk and eggs do better on a shelf. \ud83e\udd5b\n\nChecked yours yet? Tell us the number.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+            "source_note": "U.S. EPA, Reducing Wasted Food at Home (confirmed 2026-12-21): 'Refrigerators should be set to maintain a temperature of 40 \u00b0F or below' and 'The refrigerator door is the warmest part of the fridge' (milk and eggs not recommended in the door). https://www.epa.gov/recycle/reducing-wasted-food-home . U.S. FDA, Refrigerator Thermometers: Cold Facts about Food Safety (confirmed 2026-12-21): fridge 40 \u00b0F or below, freezer 0 \u00b0F, use an inexpensive freestanding appliance thermometer. https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety . IDEAS.md 2026-12-18 #10 (air-circulation tip left out since the Dec 17 'how full is your fridge' post covered fullness).",
+            "status": "approved",
+            "approved_by": "auto-approval granted by Austin 2026-11-24"
+        },
+        {
+            "slot": "pm",
+            "time": "15:00",
+            "pillar": "what the app helps you do",
+            "image": "images/2026-12-21/pm.jpg",
+            "image_spec": {
+                "style": "cyan",
+                "kicker": "Family plan",
+                "headline": "Nobody's home to check the cupboard. The shared Pantry already knows.",
+                "body": "Up to 4 people share one Pantry, so whoever's in the aisle can see what's at home.",
+                "tip": "Do I have this? Check from the store."
+            },
+            "caption": "Your partner's at the store on the way home. The text comes in: \"Do we still have cranberry sauce?\" You're at work, the kids are at practice, and nobody's home to look.\n\nWith the StashSmart Family plan, up to 4 people share one Pantry. Whoever stocked the cupboard, everyone can see what's in it from their phone, so the answer is right there in the aisle. \ud83e\udd6b\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon to iPhone.\n\nWho sends the \"do we have\" texts at your place? Tag them.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+            "source_note": "No stat. Features and pricing from PLAYBOOK.md (shared Pantry on the Family plan for up to 4 people; in-store 'Do I have this?' check; $2.99/$3.99 per month after 1 month free). Own idea, Family plan household moment per INSIGHTS.md (week of Nov 30). Different feature and item from the Dec 19 'Do I have this?' cinnamon/stock post and the Dec 20 eggnog List post.",
+            "status": "approved",
+            "approved_by": "auto-approval granted by Austin 2026-11-24"
+        }
+    ],
+    "approved_by": "auto-approval granted by Austin 2026-11-24"
+}
