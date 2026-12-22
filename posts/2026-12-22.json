@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-22",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-22/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Three days out",
+    "headline": "A raw roast keeps 3 to 5 days in the fridge. A fresh turkey, 1 to 2.",
+    "body": "A roast bought today is fine for Friday. Pick up a fresh bird Wednesday or Thursday.",
+    "tip": "Save this for the meat counter.",
+    "source": "FoodSafety.gov, Cold Food Storage Chart"
+   },
+   "caption": "Three days to Christmas, and the meat counter is packed. Worth knowing before you load up.\n\nA raw roast keeps 3 to 5 days in the fridge, per FoodSafety.gov. So a beef or pork roast you buy today is fine for Friday.\n\nA fresh turkey or chicken is different. It only keeps 1 to 2 days. If you're buying one this week, pick it up Wednesday or Thursday, or put it straight in the freezer. \ud83e\uddca\n\nWhen are you getting yours, today or last minute?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "FoodSafety.gov, Cold Food Storage Chart (confirmed 2026-12-22): Fresh beef, veal, lamb and pork, Roasts: refrigerator 3 to 5 days, freezer 4 to 12 months; Fresh poultry, Chicken or turkey, whole: refrigerator 1 to 2 days, freezer 1 year. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . Own idea (remaining IDEAS.md 2026-12-18 ideas are slotted for Dec 24 onward). New stats, not in posts/ (turkey thaw times from Nov 18 not reused).",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-22/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Every house has one",
+    "headline": "Tag the person already snacking on the Christmas cheese board.",
+    "body": "It was for Friday. Now the brie has a corner missing.",
+    "tip": "Hide it behind the celery."
+   },
+   "caption": "The cheese and crackers were for Friday. That was the plan.\n\nThen someone came home, opened the fridge \"just to look,\" and now the brie has a corner missing and the fancy crackers are down to half a sleeve. Every house has this person. Sometimes it's us.\n\nHide it behind the celery. Nobody looks behind the celery. And maybe put another box of crackers on the list while you're at it.\n\nTag your pre-Christmas snacker. \ud83d\ude4c\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Scene-based tag-someone hook per INSIGHTS.md (week of Nov 30). Own idea.",
+   "status": "drafted"
+  }
+ ]
+}
