@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "status": "drafted",
+ "status": "approved",
  "posts": [
   {
    "slot": "am",
@@ -16,7 +16,8 @@
    },
    "caption": "Two days to Christmas. The fridge is full, the list is mostly crossed off, and somebody just said \"we're out of foil.\"\n\nSo there's one more run. There's always one more run.\n\nWhen's your last one? Today, tomorrow morning, or are you done and never going back in there? One word is plenty. \ud83d\ude4c\n\nIf it's today, go early and check the list before you grab your keys.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "No stat. One-word-answer hook per INSIGHTS.md (week of Nov 30). Own idea (remaining IDEAS.md 2026-12-18 ideas are slotted for Dec 24 onward). Different angle from the Dec 12 'how many runs' poll (timing, not count).",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   },
   {
    "slot": "pm",
@@ -32,7 +33,8 @@
    },
    "caption": "You're home wrapping presents. Your partner texts from the checkout line: \"Didn't you save a coupon for the ham?\"\n\nYou did. It's on your phone. Which is on the counter, next to the tape.\n\nOn the StashSmart Family plan, the coupons you save show up for everyone on the plan, so whoever's at the register has them too. Same goes for the List and the Pantry. \ud83d\udcb0\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon to iPhone.\n\nWho's on register duty in your house? Tag them.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
    "source_note": "No stat. Family plan household moment per INSIGHTS.md (best pillar). Shared coupons, List and Pantry and pricing from PLAYBOOK.md. Own idea; different moment from the Nov 27 'coupon on the counter' Wallet post.",
-   "status": "drafted"
+   "status": "approved",
+   "approved_by": "auto-approval granted by Austin 2026-11-24"
   }
  ]
 }
