@@ -21,6 +21,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
    - Angle: Every house ends up with half a pie. Pumpkin and pecan keep 3 to 4 days in the fridge after baking and 1 to 2 months frozen. Freeze slices on a tray, then bag them.
    - Headline: "Leftover pumpkin pie: 3 to 4 days chilled, up to 2 months frozen."
    - Source: FoodSafety.gov, Cold Food Storage Chart: pies, pumpkin or pecan, 3 to 4 days in the refrigerator after baking and 1 to 2 months in the freezer. Fruit pie isn't listed. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (Confirmed Dec 18.)
+   - Used: 2026-12-24 (AM draft; chart re-confirmed, custard/chiffon do-not-freeze added)
 
 4. **What StashSmart helps you do** (price headline + "Do I have this?", post Dec 19 to 22, best on Facebook)
    - Angle: The main dish decides the bill, so don't pay twice for the sides you already have. Check the butter, potatoes and spices in the Pantry before the last big run. Marigold goes on $126.95.
@@ -48,6 +49,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
    - Angle: Every family has someone already planning tomorrow's leftover sandwich before dinner's over. Tag them. The caption can slip in a quick tip: get leftovers into the fridge within two hours (keep it to a phrase, since the 2-hour rule already ran).
    - Headline: "Tag the person already planning tomorrow's leftover sandwich."
    - Source: none
+   - Used: 2026-12-24 (PM draft)
 
 9. **Attention-grabbing hook** (one-word answer, post Dec 25 or 26)
    - Angle: Pie for breakfast the day after Christmas splits households. Keep it light and ask yes or no. It pairs with #3, so post them on different days.

@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-24",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-24/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Save this",
+    "headline": "Leftover pumpkin pie: 3 to 4 days in the fridge, up to 2 months frozen.",
+    "body": "Same for pecan. Custard and chiffon pies shouldn't be frozen, so eat those first.",
+    "tip": "Freeze slices on a tray, then bag them.",
+    "source": "FoodSafety.gov, Cold Food Storage Chart"
+   },
+   "caption": "It's Christmas Eve, and somewhere a whole pie is about to become half a pie that nobody wants to throw out.\n\nQuick rule worth saving. Baked pumpkin or pecan pie keeps 3 to 4 days in the fridge and 1 to 2 months in the freezer, per FoodSafety.gov. Custard and chiffon pies get the same 3 to 4 days in the fridge, but they shouldn't go in the freezer.\n\nSo if there's more pie than people, freeze a few slices on a tray, then bag them. You in January will be glad you did. \ud83e\uddca\n\nWhich pie is always left over at your house?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "FoodSafety.gov Cold Food Storage Chart (confirmed Dec 24): Pies, pumpkin or pecan: after baking 3 to 4 days refrigerated, 1 to 2 months frozen; custard and chiffon: 3 to 4 days refrigerated, do not freeze. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . IDEAS.md 2026-12-18 #3, keep-or-freeze per INSIGHTS.md.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-24/pm.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Christmas Eve",
+    "headline": "Tag the person already planning tomorrow's leftover sandwich.",
+    "body": "Dinner's barely on the table and they've already picked the bread.",
+    "tip": "Get the leftovers in the fridge within two hours."
+   },
+   "caption": "Dinner's barely on the table and someone's already asking if there'll be enough turkey (or ham) left for a sandwich tomorrow.\n\nThey've picked the bread. They know which sauce. They have plans for the stuffing too.\n\nEvery family has one. Tag yours. \ud83c\udf57\n\nAnd to keep that sandwich good, get the leftovers into the fridge within two hours of eating.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. IDEAS.md 2026-12-18 #8 (tag someone, Dec 24 PM). Two-hour fridge tip kept to a phrase (FoodSafety.gov 2-hour rule ran earlier).",
+   "status": "drafted"
+  }
+ ]
+}
