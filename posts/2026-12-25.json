@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-25",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-25/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Save this",
+    "headline": "Pumpkin or pecan pie: 3 to 4 days in the fridge, 1 to 2 months frozen.",
+    "body": "Custard and chiffon pies get 3 to 4 days too, but don't freeze those.",
+    "tip": "Freeze slices on a tray, then bag them.",
+    "source": "FoodSafety.gov, Cold Food Storage Chart"
+   },
+   "caption": "Merry Christmas. If there's a pie on the counter that's been cut into exactly once, this one's for you.\n\nBaked pumpkin or pecan pie keeps 3 to 4 days in the fridge and 1 to 2 months in the freezer, per FoodSafety.gov. Custard and chiffon pies get the same 3 to 4 days in the fridge, but skip the freezer for those.\n\nGot more pie than people? Freeze a few slices on a tray, then bag them. January pie is underrated. \ud83e\uddca\n\nSave this for the next time a pie outlasts the party.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "FoodSafety.gov Cold Food Storage Chart (re-confirmed Dec 25): Pies, pumpkin or pecan: after baking 3 to 4 days refrigerated, 1 to 2 months frozen; custard and chiffon: 3 to 4 days refrigerated, do not freeze. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . Reworked from the Dec 24 AM draft, which was never approved or posted (IDEAS.md 2026-12-18 #3, window Dec 24 to 26). Stuffing/gravy keep-or-freeze considered but dropped: not on the FoodSafety.gov chart and other charts disagree.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-25/pm.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Christmas dinner",
+    "headline": "At your place, does whoever cooked skip the dishes? Yes or no.",
+    "body": "The cook did their part. Somebody else gets the roasting pan.",
+    "tip": "Tag whoever's on sink duty tonight."
+   },
+   "caption": "Christmas dinner's done, and now there's the sink.\n\nSome houses have a rule: whoever cooked doesn't touch a single dish. They sit down, someone hands them a drink, and everyone else figures out the roasting pan.\n\nIn other houses, the cook's still scrubbing at 9pm. No judgment. Okay, a little judgment.\n\nSo, at your place: does the cook skip the dishes? Yes or no. \ud83d\ude4c\n\nTag whoever's on sink duty tonight.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. One-word answer + tag-someone scene per INSIGHTS.md (week of Nov 30).",
+   "status": "drafted"
+  }
+ ]
+}

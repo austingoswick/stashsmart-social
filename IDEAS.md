@@ -22,6 +22,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
    - Headline: "Leftover pumpkin pie: 3 to 4 days chilled, up to 2 months frozen."
    - Source: FoodSafety.gov, Cold Food Storage Chart: pies, pumpkin or pecan, 3 to 4 days in the refrigerator after baking and 1 to 2 months in the freezer. Fruit pie isn't listed. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (Confirmed Dec 18.)
    - Used: 2026-12-24 (AM draft; chart re-confirmed, custard/chiffon do-not-freeze added)
+   - Used: 2026-12-25 (AM draft; Dec 24 draft was never approved, reworked for Christmas Day; chart re-confirmed)
 
 4. **What StashSmart helps you do** (price headline + "Do I have this?", post Dec 19 to 22, best on Facebook)
    - Angle: The main dish decides the bill, so don't pay twice for the sides you already have. Check the butter, potatoes and spices in the Pantry before the last big run. Marigold goes on $126.95.
