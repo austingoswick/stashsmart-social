@@ -2,6 +2,60 @@
 
 Written every Friday by the weekly content-ideas run. The daily posting run reads this file and uses these ideas first (marking each one used with the date). Newest week at the top.
 
+## 2026-12-25
+
+Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa runs Sat Dec 26 to Fri Jan 1, New Year's Eve is Thu Dec 31 and New Year's Day is Fri Jan 1. Most schools go back around Mon Jan 4, and Three Kings Day is Wed Jan 6. Manual approval is back from Dec 24, so drafts need Austin's reply. Per INSIGHTS.md (week of Nov 30), this week leans on scene hooks with a tag CTA, a Family plan moment, keep-or-freeze rules and one-word or number answers. Every fact gets one habit, and there's no myth-vs-fact. The mix is 3 facts, 3 app posts and 4 hooks. Off-limits (already posted): everything in posts/ through Dec 23. That includes the FDA 20% date-label stat (Nov 11), leftovers 3 to 4 days and 2 to 6 months frozen, ham, roast and turkey raw times, the 40°F fridge check, EPA 96%, ReFED $762, the 42%, 23% and 89% host stats, Ohio State CFAES Christmas dinner, the 2-hour rule, and the eggnog, rolls, cranberry, coupon-at-register and cheese-board moments. The Dec 24 and 25 drafts (pumpkin pie, leftover sandwich, dishes) weren't approved at the time of this run, so don't repeat them if they do go out. Still unused from 2026-12-18: #1 (Frigidaire 52% forgot), #5 (Ipsos 71% save more), #6 (Dec 26 fridge opens) and #9 (pie for breakfast). They're fine to use this week. News: USDA ERS updated its Food Price Outlook on Dec 23 with 2027 forecasts (next update Jan 25). The figures are in the download files, which weren't checked this run, so open "Changes in Consumer Price Indexes, 2024 through 2027" before using a number: https://www.ers.usda.gov/data-products/food-price-outlook . December CPI comes out mid-January.
+
+1. **Food-waste fact** (date labels + habit, paper, post Dec 26 to 29)
+   - Angle: The fridge clean-out after Christmas is when good food gets tossed because of a date. Habit: "best by" usually means peak quality, so check the food itself before it goes in the bin (meat, dairy and eggs still deserve caution). This is a different stat from the Nov 11 FDA 20% post.
+   - Headline: "43% of us always or usually toss food near its label date."
+   - Source: ReFED, "How confusing date food labels are hitting your wallet" (Mar 3, 2026), citing a Feb 2025 Harris Poll for ReFED and partners. 43% said they always or usually discard food near or past the label date, up from 37% in 2016. https://refed.org/articles/how-confusing-date-food-labels-are-hitting-your-wallet-five-things-to-know-about-food-date-labels-consumer-behavior-and-policy/ (For the quality-not-safety habit line, confirm wording on FDA's date-label page before posting, or keep it general.)
+
+2. **What StashSmart helps you do** (Pantry 48-hour expiry alerts, price hook, best on Facebook)
+   - Angle: Higher grocery bills are already changing habits. Most people paying more now check what needs using up and cook it. The 48-hour heads-up does the checking for you.
+   - Headline: "Paying more for groceries? 77% now use up what's at home more often."
+   - Source: ReFED, same Mar 3, 2026 article, citing the Jan 2026 ReFED/YouGov survey (1,000 U.S. consumers). 77% of consumers who spent more on groceries than last year "check and cook what needs using up more often." https://refed.org/articles/how-confusing-date-food-labels-are-hitting-your-wallet-five-things-to-know-about-food-date-labels-consumer-behavior-and-policy/ (The caption should say "of people spending more on groceries". Space it apart from #1, since it comes from the same source.)
+
+3. **Food-waste fact** (keep-or-freeze, "save this", post Dec 26 to 28)
+   - Angle: The turkey is down to the carcass and nobody wants another sandwich. Freeze it in broth or gravy for a January dinner. Habit: take the stuffing out before you store anything, use shallow containers and date the bag.
+   - Headline: "Freezing leftover turkey? In broth or gravy, it keeps up to 6 months."
+   - Source: Penn State Extension, Holiday Leftovers (updated Oct 6, 2025). Plain turkey slices keep up to 4 months frozen and turkey covered in broth or gravy up to 6 months. Frozen food stays safe indefinitely, and these times are for quality. Remove stuffing from the carcass before storing. https://extension.psu.edu/holiday-leftovers (This is a different rule from the Nov 26 "2 to 6 months" leftovers post. Say "for best quality" in the caption.)
+
+4. **Attention-grabbing hook** (one-word answer, New Year's Day, post Dec 30 to Jan 1)
+   - Angle: A lot of households have a New Year's Day food for luck, usually black-eyed peas and greens. Ask what's on the table. The caption can add a light "Do I have this?" nod, since there's always a can of black-eyed peas from last year somewhere.
+   - Headline: "New Year's Day at your place: black-eyed peas, greens or neither?"
+   - Source: none (tradition is general knowledge; background at https://www.foodnetwork.com/fn-dish/holidays/why-do-you-eat-black-eyed-peas-collard-greens-new-years)
+
+5. **What StashSmart helps you do** (Family plan shared List, post Thu Dec 31)
+   - Angle: New Year's Eve run. One person's getting snacks, the other's on the way home and swears they'll grab ice. The shared List shows who's got what, so you don't end up with two bags of ice and no limes. The caption can include the plan price line.
+   - Headline: "Someone's bringing the ice tonight. The shared list says who."
+   - Source: none (pricing from PLAYBOOK.md: 1 month free, then $2.99/month. Family: $3.99/month for up to 4 people.)
+
+6. **Attention-grabbing hook** ("be honest", number answer, post Jan 1 or 2)
+   - Angle: The first week of January is when people try to eat down the pantry before restocking. Ask how many dinners they could make right now without a store run. Tip: shop the pantry first, then make the list.
+   - Headline: "Be honest: how many dinners could you make from what's already at home?"
+   - Source: none
+
+7. **What StashSmart helps you do** (Wallet, coupons and store cards, New Year budget)
+   - Angle: Budget resolutions are easier when the savings are already in your pocket. Wallet keeps the store cards and coupons you saved on your phone, so the January budget starts at the register. Wallet last ran Dec 16 (loyalty card), so use the coupon angle.
+   - Headline: "53% plan to stick to a household budget in 2027. Start with coupons."
+   - Source: Ipsos Consumer Tracker, "Fewer Americans are resolving to lose weight for 2027" (Dec 11, 2026). 53% plan to stick to a household budget, down from 68% a year ago. https://www.ipsos.com/en-us/node/1089761 (Don't post this in the same week as 2026-12-18 #5, which uses the 71% figure from the same release. Pick one.)
+
+8. **Attention-grabbing hook** (tag someone, scene, post Dec 26 to 28)
+   - Angle: Every family has the blue cookie tin that holds sewing supplies, not cookies. Tag the person who does it. Close with a light Pantry nod about knowing what's actually in the cupboard. No stat.
+   - Headline: "Tag the person whose cookie tin is full of sewing supplies."
+   - Source: none
+
+9. **Food-waste fact** (fact + habit, paper, post Dec 26 to 30)
+   - Angle: After Christmas the fridge is stuffed, and that's when things get lost at the back and the cold doesn't reach them. Habit: don't overfill it so cold air can circulate, date the containers and move the oldest to the front. This completes the 2026-12-18 #10 tip that was left out for lack of a source.
+   - Headline: "Packed fridge after the holidays? Leave room so cold air can move."
+   - Source: Penn State Extension, Holiday Leftovers (updated Oct 6, 2025). It says not to overfill the refrigerator so cold air can circulate, to date packages and use the oldest first, and to keep the fridge at 40°F or below. https://extension.psu.edu/holiday-leftovers (The 40°F line already ran Dec 21, so leave it out.)
+
+10. **Attention-grabbing hook** (number answer, Fri/Sat PM, post Jan 1 to 2)
+    - Angle: Budget dinners are everywhere right now. Ask for everyone's go-to family dinner under $10.00, and make it a thread people can save. The caption can mention the TikTok search jump.
+    - Headline: "Searches for budget meals jumped 770%. What's your dinner for under $10.00?"
+    - Source: Axios, "Thanksgiving's hottest chefs are serving up cheap meals" (Nov 25, 2026), citing TikTok data. U.S. searches for "budget meal" rose 770% in the four weeks before Thanksgiving vs. 2025, and "cheap dinner ideas" searches more than doubled. https://www.axios.com/2026/11/25/thanksgiving-tiktok-budget-cooking-chefs (The caption should say "on TikTok before Thanksgiving". Drop the stat and keep the question if Austin wants only primary sources.)
+
 ## 2026-12-18
 
 Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs Sat Dec 26 to Fri Jan 1, and New Year's Day is Fri Jan 1. Auto-approval ends Wed Dec 23, so drafts from Dec 24 need Austin's reply again. Holiday ideas are tagged with a posting window. #3, #6, #8 and #9 suit Dec 24 to 26, and #5 works any day from Dec 26 if it isn't used this week. Per INSIGHTS.md (week of Nov 30), this week leans on scene hooks with a tag or name-someone CTA, Family plan moments, keep-or-freeze rules and one-word or number answers. Every fact gets an everyday habit, and there's no myth-vs-fact. Off-limits (already posted): everything in posts/ through Dec 18. That includes leftovers 3 to 4 days and 2 to 6 months frozen (Nov 24 and 26), ham, lunch meat, eggnog, cookie dough, the 2-hour rule, ReFED $762 and the Nov 10 $2,913 family-of-four figure (so skip EPA's "almost $3,000"), the Ohio State Thanksgiving 78%, BLS Nov CPI (+3.1%, produce +6.7%, eggs -11.8%), FMI 71% loyalty, and the rolls, potatoes, butter, sprinkles, milk, fridge 1-to-10, cookie-tester and "name on the leftovers" moments. News this week: Ohio State CFAES (Dec 7) priced Christmas dinner for eight at $51.79 with ham, $52.25 with turkey and $126.95 with rib roast. Axios (Dec 16, citing Expana) has the wholesale Christmas dinner basket up nearly 7% and retail potatoes up about 10%. Ipsos (Dec 11) found 71% of Americans resolving to save more money in 2027. USDA FNS opened comments (Dec 15, due Jan 14) on a new 900-household food waste study using diaries and bin audits, but it has no figures yet. Dec CPI isn't out until mid-January.
@@ -126,68 +180,3 @@ Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukk
     - Headline: "Christmas dinner at your place: ham, turkey or something else?"
     - Source: none
     - Used: 2026-12-13 (AM)
-
-## 2026-12-04
-
-Ideas for Dec 5 to 11, the run-up to Christmas. Hanukkah runs through nightfall Sat Dec 12. Holiday baking peaks Dec 14 to 24, and November CPI comes out Thu Dec 10 at 8:30am ET, so check it for a fresh price headline that day. Per INSIGHTS.md, this week leans on myth-vs-fact and how-to hooks and on food-waste facts with one habit each, mostly on paper. App posts are kept to 3 of 10, each tied to a price or one concrete moment, with no Meals post. #3 or #4 would make a good short Reel or carousel. Off-limits (already posted): everything in posts/ through Dec 4. That includes the 2-hour rule, leftovers 3 to 4 days, the egg-freezing myth, soup times, ERS veg, beef and eggs, EPA 40% at home and EPA water, and ReFED 56% and 24%. No Wallet this week (it ran Nov 13 and Nov 27). News: FMI (Nov 12) found 45% of holiday celebrants are extremely or very concerned about rising holiday food prices, up 8 points from 2025, and 65% would like to use AI in holiday meal planning. ERS has food at home at +2.4% for 2026. Instacart's cookie report (Dec 1) shows gingerbread kits at +992%, icing +658% and sprinkles +420% from Dec 14 to 24.
-
-1. **Food-waste fact** (Christmas prep, post Dec 5 to 8)
-   - Angle: A lot of holiday waste happens before anyone cooks, when the fridge gets cleared to make room. Habit: start an "eat the fridge" week now, two weeks out, so nothing has to be tossed later.
-   - Headline: "42% of hosts toss food just clearing the fridge before a holiday."
-   - Source: ReFED, Make A Plan! Thanksgiving Food Waste Starts Way Sooner Than You Think (Oct 30, 2026; NIQ BASES survey, Sept 2026, n=2,017). The finding is that 42% of Thanksgiving hosts discard food while "clearing out the fridge or pantry ahead of the holiday," and 36% clear out the freezer. https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/ (These are Thanksgiving hosts, so the caption should say so and apply it to Christmas as advice.)
-   - Used: 2026-12-05 (AM; ReFED page confirmed 42% of Thanksgiving hosts)
-
-2. **Food-waste fact** (positive habit)
-   - Angle: Most people never use the easiest leftover saver they own. 31% end up tossing fresh holiday leftovers, but only 23% freeze them. Habit: freeze a portion on day two.
-   - Headline: "Only 23% of people freeze their holiday leftovers. The freezer is right there."
-   - Source: ReFED, Make A Plan! (Oct 30, 2026), same survey. 23% "turn to the freezer to extend the life of leftovers," and 31% of those hosting or attending discard fresh Thanksgiving leftovers. https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/
-   - Used: 2026-12-07 (AM; 23% and 31% wording confirmed via GCN coverage of the ReFED release)
-
-3. **Attention-grabbing hook** (myth or fact, Fri Dec 11 or Sat Dec 12 PM)
-   - Angle: Myth. Homemade eggnog keeps 2 to 4 days in the fridge and shouldn't be frozen. Store-bought keeps 3 to 5 days in the fridge and 6 months frozen. Add a "save this" CTA.
-   - Headline: "Myth or fact: homemade eggnog keeps in the freezer."
-   - Source: FoodSafety.gov, Cold Food Storage Chart (eggnog: commercial is 3 to 5 days refrigerated and 6 months frozen; homemade is 2 to 4 days refrigerated, do not freeze). https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (Confirmed Dec 4. Caption can add: make homemade nog with pasteurized eggs, per https://www.foodsafety.gov/blog/food-safety-tips-holidays)
-   - Used: 2026-12-10 (AM; as a keep-or-freeze "save this" rule, not myth-vs-fact; chart re-confirmed)
-
-4. **Attention-grabbing hook** (how-to, "save this", baking weekend)
-   - Angle: Make the dough this weekend and bake it fresh the week of Christmas. Freeze it double-wrapped, labeled and dated. Thaw it in the fridge, not on the counter. Don't freeze frosted cookies; frost them after they thaw.
-   - Headline: "Raw cookie dough: 2 to 3 days in the fridge, 3 months frozen."
-   - Source: Michigan State University Extension, Plan ahead cookies you can use, safely (raw dough is 2 to 3 days covered in the fridge and up to 3 months frozen; baked cookies about 2 months frozen). https://www.canr.msu.edu/news/plan_ahead_cookies_you_can_use_-_safely (This page is from 2012 but the guidance is standard. Caption: don't eat the raw dough, per FoodSafety.gov.)
-   - Used: 2026-12-05 (PM; MSU confirmed 3 months frozen, thaw in fridge, frost after thawing; fridge days not stated, left out)
-
-5. **Attention-grabbing hook** (number-answer poll)
-   - Angle: Everyone has a cookie number. Ask how many batches people are baking this year. Use the Instacart peak as the hook and keep it light.
-   - Headline: "Cookie baking peaks Dec. 20. How many batches are you making this year?"
-   - Source: Instacart, National Cookie Day Report (updated Dec 1, 2026; data Oct 2025 to Sept 2026). On Dec 20, from-scratch chocolate chip orders hit 8 times their usual share (+722%). https://company.instacart.com/data-trends/national-cookie-day-report (These are Instacart orders, so say "on Instacart" in the caption.)
-   - Used: 2026-12-07 (PM; poll only, Instacart stat dropped)
-
-6. **What StashSmart helps you do** (List + "Do I have this?")
-   - Angle: There are already three half-used jars of sprinkles in the cabinet. Check before you add a fourth to the cart. It's the same with food coloring and vanilla (a different moment from the Dec 1 vanilla tag post).
-   - Headline: "Sprinkle orders jump 420% in the days before Christmas. Check the cabinet first."
-   - Source: Instacart, National Cookie Day Report (Dec 1, 2026). From Dec 14 to 24, sprinkles were +420%, icing +658% and food coloring +359%. https://company.instacart.com/data-trends/national-cookie-day-report
-   - Used: 2026-12-08 (PM; Stacker copy of the report confirmed sprinkles +420% share vs usual, Dec 14 to 24, 2025; stat in caption only)
-
-7. **What StashSmart helps you do** (Pantry expiry alerts, price headline, best on Facebook)
-   - Angle: Groceries keep creeping up, so the cheapest food is what's already in your fridge. Use the 48-hour heads-up to cook it first.
-   - Headline: "Groceries are on track to cost 2.4% more this year. Shop the fridge."
-   - Source: USDA ERS, Food Price Outlook, Summary Findings (Nov 24, 2026): food-at-home prices are forecast to rise 2.4% in 2026. https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings (Couldn't re-open the ERS page on Dec 4, so confirm before posting. If the Dec 10 CPI release has a fresher year-over-year number, use that instead: https://www.bls.gov/news.release/cpi.nr0.htm)
-   - 2026-12-09: still couldn't open the ERS page and search results conflicted, so not used. Try the Dec 10 CPI instead.
-   - Used: 2026-12-10 (PM; BLS Nov CPI food at home +3.1% over 12 months, as a Family plan butter moment instead of Pantry alerts)
-
-8. **What StashSmart helps you do** (Family plan shared List, holiday guests)
-   - Angle: Guests are coming, everyone's helping and three people grab potatoes. With one shared List for up to 4 people, the second person sees it's covered. The caption can include the plan price line.
-   - Headline: "One shared list, so nobody buys a third bag of potatoes."
-   - Source: none (pricing from PLAYBOOK.md: Family $3.99/month for up to 4 people). This is a different moment from the Nov 22 milk post and the Nov 30 coffee-text post.
-   - Used: 2026-12-06 (PM)
-
-9. **Attention-grabbing hook** ("be honest", number answer, Fri/Sat)
-   - Angle: Everyone has a door full of half-used condiments. Ask for the count, and add a light nod to the Pantry knowing what's open. No stat.
-   - Headline: "Be honest: how many open jars of mustard are in your fridge?"
-   - Source: none
-   - Used: 2026-12-06 (AM)
-
-10. **Food-waste fact** (fact + habit, folds Meals into a tip)
-    - Angle: Nearly everyone hosting cooks extra on purpose, which is fine if the leftovers have a plan. Habit: before the holiday, pick the two meals the leftovers turn into. Keep the caption short and lead with the number.
-    - Headline: "89% of hosts cook extra on purpose. Plan the leftovers too."
-    - Source: ReFED, Make A Plan! (Oct 30, 2026). 89% of Thanksgiving hosts report "intentionally preparing more food than needed" (34% to make sure there's enough, 36% to have leftovers). https://refed.org/articles/make-a-plan-thanksgiving-food-waste-starts-way-sooner-than-you-think/ (Don't post this in the same week as #1 and #2 without spacing them out, since all three come from one source.)
-    - Used: 2026-12-09 (PM; 89%/34%/36% confirmed via GCN coverage of the ReFED release)
