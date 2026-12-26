@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-26/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Save this",
+    "headline": "Freezing leftover turkey? In broth or gravy, it keeps up to 6 months.",
+    "body": "Plain slices keep up to 4 months. Both times are for best quality.",
+    "tip": "Take the stuffing out first, then date the bag.",
+    "source": "Penn State Extension, Holiday Leftovers"
+   },
+   "caption": "It's the day after Christmas, the turkey's down to the last of the meat, and nobody's excited about turkey again tonight.\n\nFreeze it instead. Turkey covered in broth or gravy keeps up to 6 months in the freezer, and plain slices up to 4 months, per Penn State Extension. Those times are about quality. Kept frozen, it stays safe.\n\nTwo things first: get the stuffing out of the bird, and use shallow containers so it cools fast. Then write the date on the bag. \ud83e\uddca\n\nA turkey pot pie in January is a nice surprise. Save this for later.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "Penn State Extension, Holiday Leftovers (updated Oct 6, 2025; confirmed 2026-12-26): 'Slices or pieces of plain turkey can be frozen for up to 4 months.' 'Turkey covered with broth or gravy can be frozen for up to 6 months.' 'Freezer storage times are based on quality; if they remain frozen, they will be safe indefinitely.' 'Stuffing must be removed from the turkey carcass before it is refrigerated or frozen.' 'Divide cooked foods into shallow containers for rapid cooling.' 'Date packages before storing.' https://extension.psu.edu/holiday-leftovers . IDEAS.md 2026-12-25 #3.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-26/pm.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Tag them",
+    "headline": "Tag the person whose cookie tin is full of sewing supplies.",
+    "body": "You open it hoping for a butter cookie. It's needles and buttons. Again.",
+    "tip": "Know what's really in the cupboard before you shop."
+   },
+   "caption": "Every family has one. The cookie tin on the shelf that hasn't held a cookie in years.\n\nYou pop the lid hoping for a butter cookie and it's needles, thread and a button from a coat nobody owns anymore. Every single time, you fall for it.\n\nKitchens are full of little surprises like that. The label on the outside says one thing, the inside says another. That's kind of why we're building StashSmart. \ud83e\udd6b\n\nTag the person whose tin is full of sewing supplies.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Scene-based tag-someone hook, Saturday PM, per INSIGHTS.md (week of Nov 30). IDEAS.md 2026-12-25 #8.",
+   "status": "drafted"
+  }
+ ]
+}

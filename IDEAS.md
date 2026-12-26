@@ -20,6 +20,7 @@ Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa ru
    - Angle: The turkey is down to the carcass and nobody wants another sandwich. Freeze it in broth or gravy for a January dinner. Habit: take the stuffing out before you store anything, use shallow containers and date the bag.
    - Headline: "Freezing leftover turkey? In broth or gravy, it keeps up to 6 months."
    - Source: Penn State Extension, Holiday Leftovers (updated Oct 6, 2025). Plain turkey slices keep up to 4 months frozen and turkey covered in broth or gravy up to 6 months. Frozen food stays safe indefinitely, and these times are for quality. Remove stuffing from the carcass before storing. https://extension.psu.edu/holiday-leftovers (This is a different rule from the Nov 26 "2 to 6 months" leftovers post. Say "for best quality" in the caption.)
+   - Used: 2026-12-26 (AM draft; Penn State page re-confirmed, updated Oct 6, 2025)
 
 4. **Attention-grabbing hook** (one-word answer, New Year's Day, post Dec 30 to Jan 1)
    - Angle: A lot of households have a New Year's Day food for luck, usually black-eyed peas and greens. Ask what's on the table. The caption can add a light "Do I have this?" nod, since there's always a can of black-eyed peas from last year somewhere.
@@ -45,6 +46,7 @@ Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa ru
    - Angle: Every family has the blue cookie tin that holds sewing supplies, not cookies. Tag the person who does it. Close with a light Pantry nod about knowing what's actually in the cupboard. No stat.
    - Headline: "Tag the person whose cookie tin is full of sewing supplies."
    - Source: none
+   - Used: 2026-12-26 (PM draft)
 
 9. **Food-waste fact** (fact + habit, paper, post Dec 26 to 30)
    - Angle: After Christmas the fridge is stuffed, and that's when things get lost at the back and the cold doesn't reach them. Habit: don't overfill it so cold air can circulate, date the containers and move the oldest to the front. This completes the 2026-12-18 #10 tip that was left out for lack of a source.
