@@ -15,6 +15,7 @@ Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa ru
    - Angle: Higher grocery bills are already changing habits. Most people paying more now check what needs using up and cook it. The 48-hour heads-up does the checking for you.
    - Headline: "Paying more for groceries? 77% now use up what's at home more often."
    - Source: ReFED, same Mar 3, 2026 article, citing the Jan 2026 ReFED/YouGov survey (1,000 U.S. consumers). 77% of consumers who spent more on groceries than last year "check and cook what needs using up more often." https://refed.org/articles/how-confusing-date-food-labels-are-hitting-your-wallet-five-things-to-know-about-food-date-labels-consumer-behavior-and-policy/ (The caption should say "of people spending more on groceries". Space it apart from #1, since it comes from the same source.)
+   - Used: 2026-12-27 (PM draft; ReFED article re-confirmed)
 
 3. **Food-waste fact** (keep-or-freeze, "save this", post Dec 26 to 28)
    - Angle: The turkey is down to the carcass and nobody wants another sandwich. Freeze it in broth or gravy for a January dinner. Habit: take the stuffing out before you store anything, use shallow containers and date the bag.
@@ -52,6 +53,7 @@ Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa ru
    - Angle: After Christmas the fridge is stuffed, and that's when things get lost at the back and the cold doesn't reach them. Habit: don't overfill it so cold air can circulate, date the containers and move the oldest to the front. This completes the 2026-12-18 #10 tip that was left out for lack of a source.
    - Headline: "Packed fridge after the holidays? Leave room so cold air can move."
    - Source: Penn State Extension, Holiday Leftovers (updated Oct 6, 2025). It says not to overfill the refrigerator so cold air can circulate, to date packages and use the oldest first, and to keep the fridge at 40°F or below. https://extension.psu.edu/holiday-leftovers (The 40°F line already ran Dec 21, so leave it out.)
+   - Used: 2026-12-27 (AM draft; Penn State page confirmed overfill and oldest-first lines)
 
 10. **Attention-grabbing hook** (number answer, Fri/Sat PM, post Jan 1 to 2)
     - Angle: Budget dinners are everywhere right now. Ask for everyone's go-to family dinner under $10.00, and make it a thread people can save. The caption can mention the TikTok search jump.

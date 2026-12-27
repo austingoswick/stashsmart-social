@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-27",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-27/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Fridge reset",
+    "headline": "Packed fridge after the holidays? Leave room so cold air can move.",
+    "body": "Space between foods lets the cold reach everything, not just the front row.",
+    "tip": "Date the containers. Oldest goes to the front.",
+    "source": "Penn State Extension, Holiday Leftovers"
+   },
+   "caption": "Two days after Christmas and the fridge is a game of Jenga. The ham's on top of the cheese, the cheese is on top of the gravy, and something in the back hasn't seen daylight since Wednesday.\n\nPenn State Extension's advice is simple: don't overfill it. Leave some space between foods so the cold air can actually get around.\n\nSo here's a small Sunday reset. Pull it all out, date anything that isn't dated, and put the oldest stuff up front where you'll see it. \ud83e\uddca\n\nWhat's hiding at the back of yours right now?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "Penn State Extension, Holiday Leftovers (updated Oct 6, 2025; confirmed 2026-12-27): 'Avoid overfilling the refrigerator. Allow space between foods in the refrigerator for cold air to circulate.' 'Date packages before storing, and always use the oldest first.' https://extension.psu.edu/holiday-leftovers . IDEAS.md 2026-12-25 #9 (40\u00b0F line left out, ran Dec 21).",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "what the app helps you do",
+   "image": "images/2026-12-27/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Pantry",
+    "headline": "Paying more for groceries? 77% now use up what's at home more often.",
+    "body": "The Pantry gives you a heads-up 48 hours before food goes bad.",
+    "tip": "Know what you have. Buy what you need.",
+    "source": "ReFED and YouGov survey, Jan 2026"
+   },
+   "caption": "Groceries cost more than they did a year ago, and a lot of us have changed how we cook because of it.\n\nIn a January ReFED and YouGov survey, 77% of people spending more on groceries said they check what needs using up and cook it more often. Same here. The half bag of spinach gets a job now.\n\nThe hard part is remembering it's there. That's what the Pantry in StashSmart is for. It gives you a heads-up 48 hours before something goes bad, so the spinach makes it into dinner instead of the bin. \ud83e\udd6b\n\nComing soon to iPhone. Follow along so you don't miss it.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "ReFED, 'How confusing date food labels are hitting your wallet' (Mar 3, 2026; confirmed 2026-12-27): among consumers who spent more on groceries than last year, 77% check and cook what needs using up more often; ReFED/YouGov nationally representative survey of 1,000 U.S. consumers, Jan 2026. https://refed.org/articles/how-confusing-date-food-labels-are-hitting-your-wallet-five-things-to-know-about-food-date-labels-consumer-behavior-and-policy/ . 48-hour alert from PLAYBOOK.md. IDEAS.md 2026-12-25 #2.",
+   "status": "drafted"
+  }
+ ]
+}
