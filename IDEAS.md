@@ -68,6 +68,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
    - Angle: Most leftovers don't get tossed because they went bad. People forget they're there. Christmas leftovers are pushed to the back behind everything else, and the 48-hour heads-up brings them back to the front.
    - Headline: "The top reason leftovers get tossed: 52% say they forgot."
    - Source: Atomik Research survey for Frigidaire (2,000 U.S. adults, Mar 20 to 24, 2026, ±2 pts), via Stacker, Jun 10, 2026: 52% say the top reason they throw leftovers out is that they forgot. 74% say leftovers get thrown away at least once a week. https://stacker.com/stories/food-drink/americans-say-they-love-leftovers-so-why-do-they-keep-throwing-them-away (This is a brand-sponsored survey, so name it as "a Frigidaire survey" in the caption and `source_note`. Drop it if Austin wants only EPA, USDA, ReFED or NRDC-level sources.)
+   - Dropped 2026-12-28: the Frigidaire/Electrolux release gives 40% food safety or freshness as the main reason and doesn't show 52% forgot. Don't use the 52% figure.
 
 2. **Food-waste fact** (fact + habit, paper)
    - Angle: Almost none of the food we waste at home gets composted. Habit: keep a freezer bag for veggie ends, peels and herb stems, then make stock with it after the holidays. That gives the stat an everyday hook, per INSIGHTS.md.
@@ -92,6 +93,7 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
    - Angle: Saving money is a top 2027 resolution, and the easiest place to start is the food you already bought. Ask: what's one thing you'll stop buying twice? Tip: shop the fridge first in January.
    - Headline: "71% of Americans want to save more in 2027. Start with the fridge."
    - Source: Ipsos Consumer Tracker, "Fewer Americans are resolving to lose weight for 2027" (Dec 11, 2026): 71% plan to save more money, down from 78%, and 53% plan to stick to a household budget. https://www.ipsos.com/en-us/fewer-americans-are-resolving-lose-weight-2027
+   - Used: 2026-12-28 (AM draft; Ipsos page confirmed 78% to 71%)
 
 6. **Attention-grabbing hook** ("be honest", number answer, post Dec 26)
    - Angle: The day after Christmas, everyone opens the fridge just to look at the leftovers. Ask for the honest number. Light, no stat.

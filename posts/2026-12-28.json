@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-28",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-28/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "New year",
+    "headline": "71% of Americans plan to save more in 2027. Start with the fridge.",
+    "body": "Look in the fridge and the cupboard before you write the first list of the year.",
+    "tip": "What do you always end up buying twice?",
+    "source": "Ipsos Consumer Tracker, Dec 2026"
+   },
+   "caption": "January's almost here, and money is on a lot of minds. In Ipsos's December survey, 71% of Americans said they plan to save more money in 2027.\n\nThe easiest place to start is the stuff you already paid for. Before the first big shop of the year, open the fridge and the cupboard and actually look. Odds are there's a second jar of something in there. \ud83e\udd6b\n\nSo, one-word answers only: what's the thing you always end up buying twice?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "Ipsos Consumer Tracker, 'Fewer Americans are resolving to lose weight for 2027' (Dec 11, 2026; confirmed 2026-12-28): 'saving more money (down 7 points, from 78% to 71%)'. https://www.ipsos.com/en-us/node/1089761 . IDEAS.md 2026-12-18 #5. Not paired with the 53% budget stat (2026-12-25 #7) this week.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "what the app helps you do",
+   "image": "images/2026-12-28/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Family plan",
+    "headline": "Leftover week. Everyone in the house can see what needs eating first.",
+    "body": "On the Family plan, the Pantry is shared with up to 3 other people at home.",
+    "tip": "Tonight's dinner: whatever's closest to its date."
+   },
+   "caption": "Christmas Day, everyone grabs a plate of leftovers. By the 28th, nobody remembers what's in which container, and the ham is starting to look nervous.\n\nOn the StashSmart Family plan, the Pantry is shared with up to 3 other people in your house. Everyone can see what's in there and what needs eating first, so tonight's dinner can be the stuff that's about to turn. \ud83c\udf57\n\n1 month free, then $2.99/month. Family: $3.99/month for up to 4 people. Coming soon to iPhone.\n\nWho's the leftovers champion at your place? Tag them.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Family plan household moment per INSIGHTS.md (best pillar). Shared Pantry (up to 3 other household members), expiry tracking and pricing from PLAYBOOK.md. Replaces IDEAS.md 2026-12-18 #1: the Frigidaire/Electrolux release (Atomik Research, 2,000 adults, Mar 20-24, 2026) gives 40% food safety/freshness as the main reason and doesn't show the 52% 'forgot' figure, so the stat was dropped.",
+   "status": "drafted"
+  }
+ ]
+}
