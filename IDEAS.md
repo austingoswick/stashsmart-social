@@ -10,6 +10,7 @@ Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa ru
    - Angle: The fridge clean-out after Christmas is when good food gets tossed because of a date. Habit: "best by" usually means peak quality, so check the food itself before it goes in the bin (meat, dairy and eggs still deserve caution). This is a different stat from the Nov 11 FDA 20% post.
    - Headline: "43% of us always or usually toss food near its label date."
    - Source: ReFED, "How confusing date food labels are hitting your wallet" (Mar 3, 2026), citing a Feb 2025 Harris Poll for ReFED and partners. 43% said they always or usually discard food near or past the label date, up from 37% in 2016. https://refed.org/articles/how-confusing-date-food-labels-are-hitting-your-wallet-five-things-to-know-about-food-date-labels-consumer-behavior-and-policy/ (For the quality-not-safety habit line, confirm wording on FDA's date-label page before posting, or keep it general.)
+   - Used: 2026-12-29 (AM draft; ReFED 43%/37% re-confirmed, quality-not-safety line from USDA FSIS Food Product Dating)
 
 2. **What StashSmart helps you do** (Pantry 48-hour expiry alerts, price hook, best on Facebook)
    - Angle: Higher grocery bills are already changing habits. Most people paying more now check what needs using up and cook it. The 48-hour heads-up does the checking for you.

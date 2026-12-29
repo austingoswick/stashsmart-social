@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-29",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2026-12-29/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Did you know",
+    "headline": "43% of us always or usually toss food near or past its label date.",
+    "body": "A \"best if used by\" date is about peak quality, not safety, says USDA. Infant formula is the exception.",
+    "tip": "Look and smell first. Then decide.",
+    "source": "Harris Poll for ReFED, Feb 2025 \u00b7 USDA FSIS"
+   },
+   "caption": "The post-Christmas fridge clean-out. You grab the crackers from the cheese board, see yesterday's date on the box, and they're in the bin before you've even opened them.\n\nYou're not the only one. In a February 2025 Harris Poll for ReFED, 43% of U.S. shoppers said they always or usually toss food near or past its label date. Back in 2016 it was 37%.\n\nHere's what USDA says: a \"best if used by\" date is about peak quality, not safety. Infant formula is the exception. If it's been stored right, look and smell before you toss it. Off smell, odd texture or mold, then it goes.\n\nWhat's the one thing you always toss right on the date?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "ReFED, 'How confusing date food labels are hitting your wallet' (Mar 3, 2026; confirmed 2026-12-29): '43% of U.S. consumers saying they always or usually discard food near or past the label date (up from 37% in 2016)', from a Feb 2025 national survey by The Harris Poll for ReFED, Harvard Law School Food Law and Policy Clinic and Johns Hopkins Bloomberg School of Public Health. https://refed.org/articles/how-confusing-date-food-labels-are-hitting-your-wallet-five-things-to-know-about-food-date-labels-consumer-behavior-and-policy/ . Quality-not-safety line: USDA FSIS, Food Product Dating ('Except for infant formula, dates are not an indicator of the product's safety'; foods without signs of spoilage may be eaten past the 'Best if Used By' date). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating . IDEAS.md 2026-12-25 #1. Different stat from the Nov 11 FDA 20% post.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-29/pm.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Tag someone",
+    "headline": "Tag the person who always sends you home with leftovers.",
+    "body": "Plus their containers. You'll return them by March.",
+    "tip": "Tape a date on each lid and eat the oldest first."
+   },
+   "caption": "Every family has one. You leave their place with half a ham, two slices of pie and a stack of their containers you swear you'll bring back.\n\nFour days later those containers are still in your fridge, and nobody remembers which one is the ham.\n\nQuick fix before New Year's: put a strip of tape on each lid with the date, and eat the oldest first. We're building StashSmart so the Pantry can give you a heads-up 48 hours before food goes bad. Coming soon to iPhone. \ud83c\udf57\n\nTag the person who always sends you home with leftovers.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Scene hook with tag CTA per INSIGHTS.md (week of Nov 30). Date-the-lid and oldest-first tip is general guidance, unattributed. 48-hour expiry alert from PLAYBOOK.md.",
+   "status": "drafted"
+  }
+ ]
+}
