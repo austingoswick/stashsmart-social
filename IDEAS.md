@@ -28,11 +28,13 @@ Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa ru
    - Angle: A lot of households have a New Year's Day food for luck, usually black-eyed peas and greens. Ask what's on the table. The caption can add a light "Do I have this?" nod, since there's always a can of black-eyed peas from last year somewhere.
    - Headline: "New Year's Day at your place: black-eyed peas, greens or neither?"
    - Source: none (tradition is general knowledge; background at https://www.foodnetwork.com/fn-dish/holidays/why-do-you-eat-black-eyed-peas-collard-greens-new-years)
+   - Used: 2026-12-30 (AM draft)
 
 5. **What StashSmart helps you do** (Family plan shared List, post Thu Dec 31)
    - Angle: New Year's Eve run. One person's getting snacks, the other's on the way home and swears they'll grab ice. The shared List shows who's got what, so you don't end up with two bags of ice and no limes. The caption can include the plan price line.
    - Headline: "Someone's bringing the ice tonight. The shared list says who."
    - Source: none (pricing from PLAYBOOK.md: 1 month free, then $2.99/month. Family: $3.99/month for up to 4 people.)
+   - Used: 2026-12-30 (PM draft, a day early as "tomorrow night")
 
 6. **Attention-grabbing hook** ("be honest", number answer, post Jan 1 or 2)
    - Angle: The first week of January is when people try to eat down the pantry before restocking. Ask how many dinners they could make right now without a store run. Tip: shop the pantry first, then make the list.

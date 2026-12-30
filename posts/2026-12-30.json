@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-30",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-30/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "One-word answer",
+    "headline": "New Year's Day at your place: black-eyed peas, greens or neither?",
+    "body": "Bonus points if there's a can from last January hiding in the cupboard.",
+    "tip": "Check the cupboard before you buy another can."
+   },
+   "caption": "Every New Year's Day, someone in the family makes black-eyed peas for luck. Usually with greens. Sometimes cornbread. Always with a story about why.\n\nAnd every year somebody digs through the cupboard and finds a can of black-eyed peas from last January, right behind the new one they just bought. \ud83e\udd6b\n\nSo, one word: what's on your table Friday? Black-eyed peas, greens, both or neither?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. New Year's Day food tradition is general knowledge (background: https://www.foodnetwork.com/fn-dish/holidays/why-do-you-eat-black-eyed-peas-collard-greens-new-years). IDEAS.md 2026-12-25 #4. New Year's Day 2027 is Friday Jan 1.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "what the app helps you do",
+   "image": "images/2026-12-30/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Family plan",
+    "headline": "Someone's bringing the ice tomorrow night. The shared List says who.",
+    "body": "Everyone on the Family plan sees the same List and checks things off as they grab them.",
+    "tip": "Know what you have. Buy what you need."
+   },
+   "caption": "Tomorrow night's run, in two parts. One of you is grabbing chips and dip on the way home. The other swore they'd get ice. Somebody's also getting limes, probably.\n\nThat's how you end up with two bags of ice and no limes. \ud83e\uddca\n\nOn the StashSmart Family plan, everyone sees the same List and checks things off as they grab them, so you know who's got what before anyone gets to the register. It's coming soon to iPhone. 1 month free, then $2.99/month. Family: $3.99/month for up to 4 people.\n\nWho's on ice duty at your place?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Family plan shared List and pricing from PLAYBOOK.md. IDEAS.md 2026-12-25 #5 (New Year's Eve run), posted a day early as 'tomorrow night'. Family-moment app post per INSIGHTS.md (week of Nov 30). Chose this over #7 (Wallet coupons/Ipsos 53%) because the coupon-at-register moment posted Dec 23 and the Dec 28 draft already used the 'buying twice' budget angle.",
+   "status": "drafted"
+  }
+ ]
+}
