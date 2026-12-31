@@ -40,6 +40,7 @@ Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa ru
    - Angle: The first week of January is when people try to eat down the pantry before restocking. Ask how many dinners they could make right now without a store run. Tip: shop the pantry first, then make the list.
    - Headline: "Be honest: how many dinners could you make from what's already at home?"
    - Source: none
+   - Used: 2026-12-31 (AM draft)
 
 7. **What StashSmart helps you do** (Wallet, coupons and store cards, New Year budget)
    - Angle: Budget resolutions are easier when the savings are already in your pocket. Wallet keeps the store cards and coupons you saved on your phone, so the January budget starts at the register. Wallet last ran Dec 16 (loyalty card), so use the coupon angle.

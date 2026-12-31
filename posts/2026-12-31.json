@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-31",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2026-12-31/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Be honest",
+    "headline": "How many dinners could you make from what's already at home?",
+    "body": "Count before the first big grocery run of January. Just a number.",
+    "tip": "Shop the pantry first. Then make the list."
+   },
+   "caption": "New Year's Eve, and the fridge is somewhere between the last of the ham and half a jar of salsa. The cupboard has pasta, two cans of beans and a bag of rice you forgot you bought.\n\nBefore the big January restock, be honest: how many dinners could you make from what's already at home? Just a number. \ud83e\udd6b\n\nOur plan for the first week of January is to shop the pantry first, then make the list. There's usually more back there than you'd think.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. IDEAS.md 2026-12-25 #6 (be honest, number answer), posted Dec 31 as a before-the-January-restock question. Shop-the-pantry-first tip is general guidance, unattributed. Different from the Dec 30 black-eyed peas and Dec 17 fridge 1-to-10 drafts.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "what the app helps you do",
+   "image": "images/2026-12-31/pm.jpg",
+   "image_spec": {
+    "style": "cyan",
+    "kicker": "Wallet",
+    "headline": "December's grocery receipts, all in one place. Not in your coat pocket.",
+    "body": "StashSmart keeps your receipts in Wallet, next to your store cards and coupons.",
+    "tip": "Know what you have. Buy what you need."
+   },
+   "caption": "January budget check, take one. You empty the tote bags, dig through your coat pockets and find three grocery receipts. One of them has faded to almost nothing.\n\nWe're building StashSmart so your receipts live in Wallet, right next to your store cards and coupons. When you sit down to see what December's groceries cost, they're all there. No shoebox, no squinting. \ud83d\udcb0\n\nWhere do your receipts end up? Tell us below. StashSmart is coming soon to iPhone.\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "No stat. Receipt storage in Wallet from PLAYBOOK.md (About StashSmart, App areas). New Year budget moment. Receipts last ran Nov 19 (holiday shop/returns angle). Skipped IDEAS.md 2026-12-25 #7 (Ipsos 53%) because the same Ipsos release's 71% was drafted Dec 28; skipped the coupon angle because the coupon-at-register moment ran Dec 23.",
+   "status": "drafted"
+  }
+ ]
+}
