@@ -63,6 +63,7 @@ Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa ru
     - Angle: Budget dinners are everywhere right now. Ask for everyone's go-to family dinner under $10.00, and make it a thread people can save. The caption can mention the TikTok search jump.
     - Headline: "Searches for budget meals jumped 770%. What's your dinner for under $10.00?"
     - Source: Axios, "Thanksgiving's hottest chefs are serving up cheap meals" (Nov 25, 2026), citing TikTok data. U.S. searches for "budget meal" rose 770% in the four weeks before Thanksgiving vs. 2025, and "cheap dinner ideas" searches more than doubled. https://www.axios.com/2026/11/25/thanksgiving-tiktok-budget-cooking-chefs (The caption should say "on TikTok before Thanksgiving". Drop the stat and keep the question if Austin wants only primary sources.)
+    - Used: 2027-01-01 (PM draft; Axios re-confirmed 770% to 23,700 vs. 2025)
 
 ## 2026-12-18
 

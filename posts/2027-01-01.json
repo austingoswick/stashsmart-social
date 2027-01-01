@@ -1,0 +1,40 @@
+{
+ "date": "2027-01-01",
+ "status": "drafted",
+ "posts": [
+  {
+   "slot": "am",
+   "time": "08:00",
+   "pillar": "food-waste fact",
+   "image": "images/2027-01-01/am.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Save this",
+    "headline": "New Year's soup or stew: 3 to 4 days chilled, 2 to 3 months frozen.",
+    "body": "Black-eyed peas, greens, whatever's simmering today. Freeze a few portions before day three.",
+    "tip": "Shallow containers, then a date on every bag.",
+    "source": "FoodSafety.gov, Cold Food Storage Chart"
+   },
+   "caption": "Happy New Year. If there's a pot of black-eyed peas or greens on the stove today, it's probably going to be lunch until Tuesday.\n\nSoup or stew with vegetables or meat keeps 3 to 4 days in the fridge and 2 to 3 months in the freezer, per FoodSafety.gov. So eat some tonight, then freeze a few portions in shallow containers before day three. Put the date on the bag. February you will be glad. 🧊\n\nWhat's simmering at your place today?\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "FoodSafety.gov Cold Food Storage Chart (re-confirmed Jan 1, 2027): soups and stews, vegetable or meat added, 3 to 4 days refrigerator, 2 to 3 months freezer. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts . New Year's Day keep-or-freeze angle; soups/stews row not used before (leftovers 3-4 days / 2-6 months ran Nov 24/26). Shallow containers and dating are general guidance.",
+   "status": "drafted"
+  },
+  {
+   "slot": "pm",
+   "time": "15:00",
+   "pillar": "attention-grabbing hook",
+   "image": "images/2027-01-01/pm.jpg",
+   "image_spec": {
+    "style": "paper",
+    "kicker": "Your turn",
+    "headline": "Budget meal searches jumped 770%. What's your family dinner for under $10.00?",
+    "body": "U.S. TikTok searches for \"budget meal,\" four weeks before Thanksgiving 2026 vs. 2025.",
+    "tip": "Drop yours below so everyone leaves with an idea.",
+    "source": "Axios, citing TikTok data, Nov. 25, 2026"
+   },
+   "caption": "Quick one for the first Friday of the year. U.S. searches for \"budget meal\" on TikTok jumped 770% in the four weeks before Thanksgiving compared with 2025, according to Axios. So we're not the only ones stretching the grocery money.\n\nRice, beans and whatever veg is hanging around totally counts.\n\nWhat's your family dinner for under $10.00? Drop it below so everyone leaves with a new idea. 💰\n\n#smartshopping #groceryshopping #familymeals #stashsmart #mobilepantry",
+   "source_note": "IDEAS.md 2026-12-25 #10. Axios, 'Thanksgiving's hottest chefs are serving up cheap meals' (Nov 25, 2026), citing TikTok data: U.S. users searching 'budget meal' up 770% to 23,700 in the four weeks before Thanksgiving vs. 2025 (re-confirmed Jan 1, 2027). https://www.axios.com/2026/11/25/thanksgiving-tiktok-budget-cooking-chefs",
+   "status": "drafted"
+  }
+ ]
+}
