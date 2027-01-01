@@ -2,6 +2,60 @@
 
 Written every Friday by the weekly content-ideas run. The daily posting run reads this file and uses these ideas first (marking each one used with the date). Newest week at the top.
 
+## 2027-01-01
+
+Ideas for Jan 2 to 8, the first full week of 2027. Most schools go back around Mon Jan 4, Three Kings Day is Wed Jan 6, Orthodox Christmas is Thu Jan 7, and all of January is National Soup Month, Veganuary and, for a lot of budget creators, a "pantry challenge" or no-spend month. NFL Wild Card weekend falls after this window, so save game-day ideas for next week. Drafts still need Austin's reply (manual approval since Dec 24). Per INSIGHTS.md (week of Nov 30), this week leans on scene hooks with a tag CTA, a Family plan moment, a price headline on an app post and one-word or number answers. Every fact gets one habit, and there's no myth-vs-fact. The mix is 3 facts, 4 app posts and 3 hooks. Off-limits (already posted): everything in posts/ through Jan 1. That includes EPA $2,913 and $56.00 a week, FDA/ReFED 30% to 40%, the FDA 20% date-label stat, ReFED 43%, 56%, 58%, 77% and $762, ERS eggs, beef and vegetables, BLS Nov CPI, the soup and stew storage times (Jan 1), the 770% budget-meal question (Jan 1) and the Dec 31 "how many dinners" question. The Dec 24 to Jan 1 drafts were still unapproved when this ran, so don't repeat them either way. Still unused from 2026-12-25: #7 (Wallet coupons, Ipsos 53% budget), which fits this week too. News: USDA ERS (Dec 23) forecasts food at home +2.3% and food away from home +3.8% in 2027. December CPI comes out mid-January and the next ERS outlook is Jan 25. USDA's 900-household food waste study takes comments until Jan 14, but it has no figures yet.
+
+1. **Food-waste fact** (fact + habit, paper, post Jan 2 to 4)
+   - Angle: The average household tosses about 6 cups of edible food a week, roughly a big mixing bowl. Habit: give the fridge one "eat first" spot on the top shelf at eye level and put whatever's closest to turning there.
+   - Headline: "The average household tosses 6.2 cups of good food every week."
+   - Source: MITRE and Gallup, "The State of Food Waste in America" (Nov 2023; 9,259 U.S. adults surveyed Jun 21 to Aug 23, 2023). "The average amount of food wasted by American households in one week is 6.2 cups, or about 322 cups per year." Edible food only. https://sites.mitre.org/household-food-waste/wp-content/uploads/sites/41/2023/11/The-State-of-Food-Waste-in-America-11-14-23.pdf (Say "self-reported" or "in a 2023 survey" in the caption. The "eat first" spot is general advice, so leave it unattributed.)
+
+2. **What StashSmart helps you do** (Meals, price headline, best on Facebook)
+   - Angle: Eating out is forecast to go up faster than groceries again this year. Dinner at home is the cheaper default when it's already decided. Save a recipe to a night in Meals and the plan is waiting at 5pm. Marigold goes on 3.8%.
+   - Headline: "In 2027, restaurant prices are forecast to rise 3.8%. Groceries, 2.3%."
+   - Source: USDA ERS, Food Price Outlook, summary findings (Dec 23, 2026): "In 2027, food-at-home prices are forecast to increase 2.3 percent" and "food-away-from-home prices are forecast to increase 3.8 percent." https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings (These are forecasts with wide ranges, so the caption should say "forecast". Meals last ran as a lead feature in November and INSIGHTS.md flagged it as weak, so keep the price at the top.)
+
+3. **Attention-grabbing hook** (tag someone, scene, post Wed Jan 6 or Thu Jan 7)
+   - Angle: Three Kings Day. Whoever gets the little baby figure in their slice of rosca de reyes owes the family tamales on Feb 2 (Candelaria). Tag the person who "accidentally" found it last year. Warm and light, no product push. A one-line List nod in the caption is fine ("masa goes on the list early").
+   - Headline: "Tag whoever found the baby in the rosca. They owe everyone tamales."
+   - Source: none (tradition is general knowledge; background at https://folklife.si.edu/magazine/foodways-holidays-rosca-de-reyes and https://nationaltoday.com/three-kings-day/ , which confirms Wed Jan 6, 2027. Customs vary by family, so keep it playful.)
+
+4. **What StashSmart helps you do** (Pantry, January pantry challenge, cyan)
+   - Angle: Lots of people are eating down the pantry and freezer this month before they buy more. The hard part is knowing what's actually in there and what needs eating first. Pantry lists it, with a heads-up 48 hours before something turns. Different from the Dec 31 "how many dinners" question, so post it a few days apart.
+   - Headline: "Doing a pantry challenge this month? Start with what expires first."
+   - Source: none (trend context: https://www.suttonsdaze.com/january-pantry-challenge/ and https://farmflavor.com/lifestyle/home/no-spend-january-how-to-stretch-your-food-budget-this-month/ . Feature details from PLAYBOOK.md.)
+
+5. **Food-waste fact** (fact + habit, paper, post Jan 5 to 8)
+   - Angle: After the holidays, everyone restocks. FDA says up to 20 pounds of food per person goes uneaten every month. Habit straight from FDA: check the fridge and pantry before you shop so you don't buy what you already have. That's a natural lead-in to "Do I have this?", but keep the image to the fact.
+   - Headline: "Up to 20 pounds of food per person goes uneaten every month."
+   - Source: U.S. FDA, "How to Cut Food Waste and Maintain Food Safety." "Between 30 and 40 percent of food in the United States goes uneaten," which is "up to 20 pounds per person per month," plus the tips "Plan meals and use shopping lists" and check the fridge and pantry before buying. https://www.fda.gov/food/consumers/how-cut-food-waste-and-maintain-food-safety (The 30% to 40% figure already ran Nov 16, so use only the 20 pounds.)
+
+6. **What StashSmart helps you do** (Family plan, back-to-school week)
+   - Angle: School's back Monday and weeknights get tight again. On the Family plan, everyone can see this week's dinners on the shared meal schedule, so nobody texts "what's for dinner" from the car. The caption can include the plan price line.
+   - Headline: "School's back Monday. Everyone can see this week's dinners."
+   - Source: none (Family plan shared meal schedule and pricing from PLAYBOOK.md: 1 month free, then $2.99/month. Family: $3.99/month for up to 4 people.)
+
+7. **Attention-grabbing hook** (one-word answer, National Soup Month)
+   - Angle: January is National Soup Month, and the best soup is the one that uses up the fridge. Ask what goes into theirs. The Jan 1 post covered soup storage times, so no storage numbers here.
+   - Headline: "January is soup month. What goes in your clean-out-the-fridge soup?"
+   - Source: none (background: https://nationaltoday.com/national-soup-month/)
+
+8. **What StashSmart helps you do** (smart List learns your habits, brand promise)
+   - Angle: You buy milk about every week and coffee every two. After a few trips, StashSmart learns that rhythm and the List gets better at remembering for you. This one's built on the brand promise, "StashSmart gets smarter every time you shop." Don't claim specific timing or accuracy.
+   - Headline: "You buy milk about once a week. Your list should know that by now."
+   - Source: none ("Learns your buying habits over time" and the promise line are from PLAYBOOK.md.)
+
+9. **Attention-grabbing hook** (light trend, tag someone)
+   - Angle: Whole Foods named zero waste one of its top 2027 food trends. Plenty of grandparents were doing it long before it was a trend, with bread heels for crumbs, bones for stock and every jar kept. Tag the person in your family who never wasted a thing.
+   - Headline: "Zero waste is a 2027 food trend. Your grandma was doing it first."
+   - Source: FoodNavigator, "Whole Foods declares 2027 the year of Zero Waste 2.0" (Dec 17, 2026), on Whole Foods Market's Top 8 Food Trend Predictions for 2027. https://www.foodnavigator.com/Article/2026/12/17/whole-foods-picks-zero-waste-as-a-2027-food-trend/ (If Austin would rather not name a retailer, say "a big grocery chain" or drop the trend line and keep the grandma scene.)
+
+10. **Food-waste fact** (leftovers habit, paper, post at least 3 days apart from #1)
+    - Angle: The leftovers habit makes the biggest difference. People who rarely throw leftovers out estimate they waste about 3.5 cups of food a week. People who often do estimate about 12. Habit: pick one night a week as leftovers night.
+    - Headline: "Rarely toss leftovers? Then you waste about 3.5 cups a week, not 12."
+    - Source: MITRE and Gallup, "The State of Food Waste in America" (Nov 2023), same report as #1. People who throw away leftovers once a month or less "estimate wasting only 3.5 cups per week of edible food," and frequent leftover throwers waste about 12 cups. https://sites.mitre.org/household-food-waste/wp-content/uploads/sites/41/2023/11/The-State-of-Food-Waste-in-America-11-14-23.pdf (Re-check the exact "about 12 cups" wording in the PDF before posting. If it isn't there, drop the 12 and use "3.5 cups a week, about half the average".)
+
 ## 2026-12-25
 
 Ideas for Dec 26 to Jan 1, the week between Christmas and New Year's. Kwanzaa runs Sat Dec 26 to Fri Jan 1, New Year's Eve is Thu Dec 31 and New Year's Day is Fri Jan 1. Most schools go back around Mon Jan 4, and Three Kings Day is Wed Jan 6. Manual approval is back from Dec 24, so drafts need Austin's reply. Per INSIGHTS.md (week of Nov 30), this week leans on scene hooks with a tag CTA, a Family plan moment, keep-or-freeze rules and one-word or number answers. Every fact gets one habit, and there's no myth-vs-fact. The mix is 3 facts, 3 app posts and 4 hooks. Off-limits (already posted): everything in posts/ through Dec 23. That includes the FDA 20% date-label stat (Nov 11), leftovers 3 to 4 days and 2 to 6 months frozen, ham, roast and turkey raw times, the 40°F fridge check, EPA 96%, ReFED $762, the 42%, 23% and 89% host stats, Ohio State CFAES Christmas dinner, the 2-hour rule, and the eggnog, rolls, cranberry, coupon-at-register and cheese-board moments. The Dec 24 and 25 drafts (pumpkin pie, leftover sandwich, dishes) weren't approved at the time of this run, so don't repeat them if they do go out. Still unused from 2026-12-18: #1 (Frigidaire 52% forgot), #5 (Ipsos 71% save more), #6 (Dec 26 fridge opens) and #9 (pie for breakfast). They're fine to use this week. News: USDA ERS updated its Food Price Outlook on Dec 23 with 2027 forecasts (next update Jan 25). The figures are in the download files, which weren't checked this run, so open "Changes in Consumer Price Indexes, 2024 through 2027" before using a number: https://www.ers.usda.gov/data-products/food-price-outlook . December CPI comes out mid-January.
@@ -127,67 +181,3 @@ Ideas for Dec 19 to 25, Christmas week (Christmas is Fri Dec 25). Kwanzaa runs S
     - Headline: "Is your fridge at 40°F or below? Check before the leftovers go in."
     - Source: U.S. EPA, Reducing Wasted Food at Home ("40 °F or below"), https://www.epa.gov/recycle/reducing-wasted-food-home , and the FoodSafety.gov Cold Food Storage Chart header (refrigerator 40°F/4°C or below), https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (The air-circulation tip is general guidance, so keep it unattributed or confirm it before naming a source.)
     - Used: 2026-12-21 (AM; EPA 40 °F and warmest-door lines and FDA thermometer/0 °F freezer page confirmed; air-circulation tip left out)
-
-## 2026-12-11
-
-Ideas for Dec 12 to 18, the last full week before Christmas (Fri Dec 25). Hanukkah ends at nightfall Sat Dec 12, cookie baking peaks Dec 14 to 24, and the winter solstice is Mon Dec 21. Kwanzaa runs Sat Dec 26 to Fri Jan 1. Auto-approval ends Dec 23, so drafts after that need Austin's reply again. Per INSIGHTS.md (week of Nov 30), this week leans on scene hooks with a tag or name-someone CTA, a Family plan moment, holiday keep-or-freeze rules and one-word or number answers. Every fact has an everyday hook and one habit, and there are no myth-vs-fact posts. Off-limits (already posted): everything in posts/ through Dec 11. That includes the ReFED 42%, 23%, 89%, 56%, 24% and 950,000 tons, EPA 40% at home, 25% holiday trash, methane and water, FMI 72% loyalty and 74% Circana, ERS eggs -29.5%, beef +9%, veg +6.5%, BLS food at home +3.1%, eggnog, cookie dough, cheese mold, and the sprinkles, vanilla, potatoes, milk, coffee-text and butter moments. News this week: Nov CPI (BLS, Dec 10) has food at home +3.1% over 12 months, fruits and vegetables +6.7% and eggs -11.8%. A new Ohio State study (Li and Roe, *Waste*, Oct 16, 2026) found Thanksgiving hosts threw out 78% more food than non-participants, produce was the biggest share, and 37% of hosts send guests home with leftovers. It covers Thanksgiving, so captions should say so and apply it to Christmas as advice.
-
-1. **Food-waste fact** (Christmas hosting, post Dec 12 to 15)
-   - Angle: Hosting means more waste, mostly because nobody knows how much guests will eat. Habit: have containers ready and send guests home with a plate. 37% of hosts already do it.
-   - Headline: "Thanksgiving hosts tossed 78% more food. Send guests home with a container."
-   - Source: Li and Roe (Ohio State), "Talking Turkey: Residential Food Waste and Thanksgiving," *Waste* 4(4):36, Oct 16, 2026. Hosts wasted 78% more than households that neither hosted nor attended, and 37% of hosts send guests home with leftovers. https://www.mdpi.com/2813-0391/4/4/36 (Couldn't open MDPI on Dec 11. Figures confirmed via https://www.consumeraffairs.com/news/thanksgiving-food-waste-adds-up-a-little-planning-could-make-a-big-difference-112326.html and https://studyfinds.com/nearly-1-in-5-cooks-toss-food-before-thanksgiving-dinner-even-starts/. Skip the "1 in 5 clear the fridge" stat, which is too close to the Dec 5 ReFED 42% post.)
-   - Used: 2026-12-12 (AM; Ohio State News page confirmed 78% vs non-celebrants, 37% to-go containers, produce largest share)
-
-2. **Food-waste fact** (produce, price hook)
-   - Angle: Produce is what gets wasted most at holiday meals, and it's the grocery category rising fastest. Habit: buy salad greens and herbs last, two days out, not a week ahead.
-   - Headline: "Produce is what we waste most at the holidays. It's up 6.7%."
-   - Source: BLS, CPI November 2026 (Dec 10, 2026). Fruits and vegetables were +6.7% over 12 months (unadjusted). https://www.bls.gov/news.release/cpi.nr0.htm The "most wasted" half is from the Ohio State study above, where produce accounted for the largest share of Thanksgiving food waste (via ConsumerAffairs, link in #1). Say "at Thanksgiving" in the caption.
-   - Used: 2026-12-15 (AM; BLS Nov CPI archive page confirmed fruits and vegetables +6.7%)
-
-3. **Food-waste fact** (money, marigold on the figure)
-   - Angle: The yearly cost of wasted food, per person, is about a Christmas dinner several times over. Habit: one "use it up" dinner a week, starting this week.
-   - Headline: "We each spend over $762.00 a year on food that ends up wasted."
-   - Source: ReFED, 2026 U.S. Food Waste Report. Consumers spend more than $762 per person per year, in and out of the home, on food that goes to waste. https://refed.org/uploads/2026-food-waste-report-design-final-1.pdf (Not posted yet. The 950,000-ton figure from the same report ran Nov 20.)
-   - Used: 2026-12-14 (AM; report PDF confirmed "more than $762 (in and out of the home) per person every year")
-
-4. **Attention-grabbing hook** (keep-or-freeze, "save this", post Dec 16 to 18)
-   - Angle: Ham is the centerpiece for a lot of Christmas tables, and leftovers come in big. Store-wrapped slices, half or spiral cut keep 3 to 5 days in the fridge. Freeze the rest the day after, and save the bone for soup.
-   - Headline: "Spiral ham: 3 to 5 days in the fridge, up to 2 months frozen."
-   - Source: FoodSafety.gov, Cold Food Storage Chart. Ham, cooked, store-wrapped, slices, half or spiral cut: refrigerator 3 to 5 days, freezer 1 to 2 months. A whole ham keeps 1 week in the fridge. https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (Confirmed Dec 11.)
-   - Used: 2026-12-16 (AM; chart re-confirmed, headline says "up to 2 months frozen")
-
-5. **What StashSmart helps you do** (Family plan shared List, Christmas run)
-   - Angle: One of you is already in the store on Dec 23, and the other just remembered the rolls. Put them on the shared List and they show up on the phone in the cart. This is a different moment from the potatoes, milk and coffee-text posts. Caption can include the plan price line.
-   - Headline: "You remembered the rolls. Good thing they're already in the cart."
-   - Source: none (pricing from PLAYBOOK.md: Family $3.99/month for up to 4 people)
-   - Used: 2026-12-13 (PM)
-
-6. **What StashSmart helps you do** ("Do I have this?", baking week)
-   - Angle: Eggs are cheaper than a year ago, but baking day still stalls when you're two short. Check the carton count before the store, not halfway through the recipe.
-   - Headline: "Eggs cost 11.8% less than last year. Still, count the carton first."
-   - Source: BLS, CPI November 2026 (Dec 10, 2026). Eggs were -11.8% over 12 months (Table 2, unadjusted). https://www.bls.gov/news.release/cpi.nr0.htm (Different stat from the Nov 28 ERS -29.5% post. Space them apart.)
-   - Used: 2026-12-15 (PM; BLS Nov CPI Table 2 confirmed eggs -11.8%)
-
-7. **What StashSmart helps you do** (Wallet, store loyalty card)
-   - Angle: Most people have their store's loyalty card. Fewer have it when they're at the register, on a keyring in the other coat. Wallet keeps them on your phone. Wallet last ran Nov 27.
-   - Headline: "71% of shoppers joined their store's loyalty program. Where's your card right now?"
-   - Source: FMI with The Hartman Group, U.S. Grocery Shopper Trends 2026: Holidays (Nov 17, 2026; 1,467 shoppers, Sept 21 to 28). 71% have joined their primary store's program when one is offered. https://perishablenews.com/retailfoodservice/fmi-holiday-shoppers-put-family-meals-first-lean-on-grocery-loyalty-programs-to-save/ (The 72% "essential to saving" stat from the same survey ran Nov 17, so use only 71%.)
-   - Used: 2026-12-16 (PM; Perishable News copy of the FMI release confirmed 71% "when one is offered")
-
-8. **Attention-grabbing hook** (number answer, Fri/Sat PM)
-   - Angle: Nobody makes just one pre-Christmas grocery run. Ask for the honest number, with a light nod to the List so the next run is the last one.
-   - Headline: "Be honest: how many grocery runs will you make before Christmas?"
-   - Source: none
-   - Used: 2026-12-12 (PM)
-
-9. **Attention-grabbing hook** (tag someone, scene)
-   - Angle: Every house has the person who writes their name on the leftovers. Tag them. In the caption, label and date leftovers so everyone knows what's still good.
-   - Headline: "Tag the person who labels their leftovers so nobody else eats them."
-   - Source: none
-   - Used: 2026-12-14 (PM; headline reworded as a question)
-
-10. **Attention-grabbing hook** (one-word answer)
-    - Angle: Christmas dinner splits households. Ask ham, turkey, prime rib or something else, and keep it light. No stat (Instacart's Christmas data is from 2024 orders).
-    - Headline: "Christmas dinner at your place: ham, turkey or something else?"
-    - Source: none
-    - Used: 2026-12-13 (AM)
